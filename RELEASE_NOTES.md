@@ -2,6 +2,22 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.6
+
+### Lisäykset
+- TV:ssä on uusi **ristinolla**-peli: kaksi pelaajaa samalla koneella tai tietokonetta vastaan. Pelataan näppäimistöllä, peliohjaimella tai kosketuksella, suomeksi.
+- TV:ssä on uusi **matikkapeli**: hauskoja testejä Suomen opetussuunnitelman (OPS 2014) mukaan luokille 3–4 (noin 8–10 v): kertotaulut, yhteen- ja vähennyslasku, jakolasku, murtolukujen alkeet, mittayksiköt, geometria ja sanalliset tehtävät. **Edistynyt**-alueella on lyhyitä oppitunteja ja testejä 11–14-vuotiaille (luokat 5–8): murtoluvut, desimaalit, prosentit, negatiiviset luvut, yhtälöt, potenssit sekä geometria ja pinta-alat. Palaute on kannustavaa, ei ankaraa.
+- Maanalainen **kiviovi** erottuu selvästi jo ennen avaamista: lämmin värinen kivi, kultainen kehys, hehku, nuoli ja kyltti. Lähellä näkyy myös vihje.
+- Pelikarttaa on laajennettu (raja 315 → 400). Vanhat paikat toimivat ennallaan; minikartta ja teleportin karttavalinta seuraavat uutta rajaa.
+
+### Muutokset
+- TV-kanavat: Hyytelö-Kakkonen on korvattu ristinollalla ja Pikkuväen uutiset matikkapelillä. Pomppupallo ja Kuutiojuoksu säilyvät.
+- Julkaisutiedot näyttävät nyt versiot 3.6, 3.5 ja 3.4.
+
+### Korjaukset
+- Lentokentän ympärillä ollut näkymätön este on poistettu. Koneeseen pääsee kävellen pihalta, ja koneen nokka osoittaa kiitotien ja matkan suuntaan.
+- Kun TV-peli alkaa, kamera ja pelinäkymä vievät pelaajan television ääreen (ei olohuoneen sohvan eteen).
+
 ## Versio 3.5
 
 ### Lisäykset
@@ -40,22 +56,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 - Maanalaiset käytävät ja köysisilta ovat leveämpiä, jotta kukaan ei jää jumiin.
 - Sirkuksesta poistuttaessa ilmestytään aivan teltan oven eteen, ei kauas sivuun.
 - Konsolivirhe `wrapToMoon is not defined` aseissa on poistettu.
-
-## Versio 3.3
-
-### Lisäykset
-- Yhteinen lentokone ja matkakohteet: Kiina (muuri, pagodi ja panda), Egypti, Japani, Yhdysvallat ja Ruotsi. Koneella pääsee myös takaisin kotiin.
-- Päivän ja yön kierto (noin 6 minuuttia). Yöllä on tähtitaivas ja jokaisella otsalamppu, jotta pimeässäkin näkee leikkiä.
-- Automaattinen first person -kamera kodin sisällä, autotallissa ja maan alla, jotta kuva ei jää talon ulkopuolelle.
-- F3 avaa pienen suorituskykynäytön (FPS ja piirtotiedot).
-
-### Muutokset
-- Grafiikka kevennettiin: kaukaiset sisätilat ja valot piilotetaan, kun kukaan ei ole paikalla. Kuvapistetiheyttä rajattiin, jotta peli kulkee sujuvammin myös useammalla pelaajalla.
-- Sirkukseen tuli viirit, valoketju, lisää penkkejä, herkkukoju, julisteet ja ystävälliset koriste-eläimet.
-- Maanalaisen jokaiseen kammioon tuli tutkittavaa (laatikot, kirjahylly, arkku, kartta, vipupalapeli ja kätkö).
-- Sohvalta noustaan sivulle, ja TV:n luota pääsee kävelemään ulos.
-
-### Korjaukset
-- Sirkuksen sisätila ei enää kaatunut puuttuvien valotyyppien takia.
-- Eväiden ostoväli ei enää estänyt herkun ostamista heti sisään tullessa.
-- Maanalaisen valot eivät jää päälle, kun tila on tyhjä.
