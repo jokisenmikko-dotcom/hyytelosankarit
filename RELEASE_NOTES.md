@@ -2,6 +2,22 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.8
+
+### Lisäykset
+- TV:n matikkapelissä Edistynyt-alue kattaa nyt koko yläkoulun (luokat 7–9, OPS 2014): trigonometrian alkeet (sini, kosini, tangentti suorakulmaisessa kolmiossa ja Pythagoraan lause), algebra (lausekkeet, yhtälöt, yhtälöparit, funktiot ja suora, potenssit, juuret, polynomien alkeet) sekä joukko-oppi (joukot, osajoukot, yhdiste, leikkaus, erotus ja Vennin diagrammit). Oppitunneissa on selkeä selitys, työstetyt esimerkit ja vihjeelliset tehtävät. Tehtävät arvotaan, jotta ne eivät toistu heti.
+- Oppitunnit ja testit avautuvat isoon, TV-kehyksellä varustettuun ruutuun, jotta teksti on luettava 14 tuuman läppärillä, tabletilla ja puhelimella.
+- Suorituksista saa matikkapisteitä pistetaulukkoon (pelaajan nimen mukaan, sama tallenne kuin muilla tuloksilla). Tietyissä rajoissa saa merkkejä, arvonimiä ja palkintohattuja (Laskupipo, Tohtorinhattu) sekä myöhemmin hohtavan jäljen. Saman helpon testin uusiminen tuottaa vähemmän pisteitä.
+
+### Muutokset
+- Aulan osiot Uutta, Julkaisutiedot ja Asetukset siirrettiin sivun alalaitaan, jotta pelin voi aloittaa suoraan perusasetuksista ja nimistä.
+- Aloita-nappi pysyy näkyvissä sivun ylälaidassa, kun selaa alaspäin (tietokone, iPad ja puhelin). Se ei peitä nimikenttiä.
+- Pelitilojen nimet ovat nyt **Kyläseikkailu** (tutki maailmaa, tee töitä ja kerää kolikoita; ei voittajaa) ja **Pistetaisto** (aloitus areenalta vastakkain; enemmän pisteitä voittava).
+- Julkaisutiedot näyttävät nyt versiot 3.8, 3.7 ja 3.6.
+
+### Korjaukset
+- Pienellä TV-ruudulla pitkät oppitunnit olisivat jääneet ahtaiksi; opiskelu tapahtuu nyt isossa ruudussa pelin sisällä.
+
 ## Versio 3.7
 
 ### Lisäykset
@@ -30,20 +46,4 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 ### Korjaukset
 - Lentokentän ympärillä ollut näkymätön este on poistettu. Koneeseen pääsee kävellen pihalta, ja koneen nokka osoittaa kiitotien ja matkan suuntaan.
 - Kun TV-peli alkaa, kamera ja pelinäkymä vievät pelaajan television ääreen (ei olohuoneen sohvan eteen).
-
-## Versio 3.5
-
-### Lisäykset
-- Peliin voi koskea sormella: vasemmalla virtuaaliohjain, oikealla isot napit (Hyppy, Käytä, Lompakko, Kartta/teleportti, Kamera, Valikko). Kameran suuntaa käännetään pyyhkäisemällä.
-- Aula ja valikot on suunniteltu isoille sormikohteille. Puhelimessa peli alkaa yhdellä pelaajalla; tabletissa (vaaka) voi pelata kahta pelaajaa, kummallakin oma kosketuspuoli. Peliohjaimet toimivat yhä.
-- Uusi grafiikkataso **Mobiili** valitaan automaattisesti kosketuslaitteilla: matala kuvapistetiheys, ei varjoja, lyhyempi näköetäisyys, ei otsalampun valoa.
-- Vaakasuunnan vihje ja kokoruutupainike (aulassa ja pelissä).
-- Asennettava kotinäyttöön (PWA): suomenkielinen nimi, kuvakkeet, toimii ilman nettiä ensimmäisen latauksen jälkeen. Ohje: MOBIILI_ASENNUS.md.
-
-### Muutokset
-- Tietokoneen näppäimistö- ja ohjainkäyttö säilyy ennallaan. Kosketusnäytöt näkyvät vain sormilaitteilla.
-- Julkaisutiedot näyttävät nyt versiot 3.5, 3.4 ja 3.3.
-
-### Korjaukset
-- Service worker rekisteröidään vain http- ja https-osoitteissa, joten peli avautuu edelleen tietokoneella suoraan index.html-tiedostosta (file://).
 
