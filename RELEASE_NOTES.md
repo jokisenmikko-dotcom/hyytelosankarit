@@ -2,6 +2,19 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.7
+
+### Lisäykset
+- Tulokset, nimet, kolikot, possu, tavarat ja asetukset tallentuvat tälle laitteelle versioituna. Selainta pyydetään pitämään tallenne pysyvänä; tila näkyy Asetuksissa.
+- Asetuksissa on **Vie tulokset** (lataa tiedoston `hyytelosankarit_tulokset_YYYY-MM-DD.json`; iPhonessa ja iPadissa voi myös kopioida tekstin) ja **Tuo tulokset** (tiedosto tai liitetty teksti). Tuonti yhdistää: parhaat pisteet säilyvät, mitään ei pyyhitä. Virheellinen tiedosto hylätään selkeällä suomenkielisellä viestillä.
+- Tallennemuoto on suunniteltu tulevaa kotiverkon synkkaa varten (esim. Proxmox LXC). Ohje: SAVE_FORMAT.md.
+
+### Muutokset
+- Julkaisutiedot näyttävät nyt versiot 3.7, 3.6 ja 3.5.
+
+### Korjaukset
+- GitHub-osoitteessa tulokset näyttivät tyhjiltä, koska selaimen muisti on eri kuin tietokoneella tiedostosta avatussa pelissä. Nyt tulokset voi siirtää viennillä ja tuonnilla, ja ne säilyvät tällä sivulla tällä laitteella. Päivitä ensin vanha pelikansio versioon 3.7 (sama paikka), vie tulokset, avaa GitHub-peli ja tuo tiedosto. Tarkemmat askeleet ovat tiedostossa SAVE_FORMAT.md.
+
 ## Versio 3.6
 
 ### Lisäykset
@@ -34,25 +47,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 ### Korjaukset
 - Service worker rekisteröidään vain http- ja https-osoitteissa, joten peli avautuu edelleen tietokoneella suoraan index.html-tiedostosta (file://).
 
-## Versio 3.4
-
-### Lisäykset
-- Ruoanlaiton reseptilistassa näet edistymisen: rivi täyttyy vihreäksi sitä mukaa kun aineksia on koossa, ja on kokonaan vihreä kun ruoka on valmis laitettavaksi.
-- Jääkaapissa on valmiina kaikki tavalliset mausteet (suola, pippuri, paprika, curry, kaneli, valkosipuli, basilika, oregano, tilli, chili, inkivääri, timjami, meirami, vanilja ja muskotti). Niitä voi käyttää kokatessa.
-- Kun ruoka valmistuu, se ilmestyy automaattisesti ruokapöytään. Voit istua tuolille ja syödä: lautanen tyhjenee ja tulee pieni onnenbonus.
-- Jokaisella hahmolla on oma lompakko ja siihen oma nappi (pelaaja 1: B, pelaaja 2: −, ohjain: View / Create). Aulakortti näyttää kartoituksen.
-- Lompakon mekaniikat: avaamalla näet setelit, kolikot, kirjastokortin, perhekuvan, kuitit ja tarrat; voit maksaa kojuilla, sirkus- ja lentolipun; lahjoittaa kolikon kaverille; säästää kotona possuun, joka kasvaa pientä korkoa; löytää kadonneita kolikoita maailmalta; pudottaa lompakon ja löytää tai palauttaa sen. Yhteistyötilassa uudet kolikot noudattavat session rahakattoa (24 / pelaaja).
-- Maan alla voi kaivaa lapiolla merkityn tunnelin naapurin taloon. Reitti on merkitty hehkuvin merkein, köydellä, nuolilla ja edistymispalkilla, jotta kukaan ei eksy. Molemmat naapurit voivat kaivaa omalta puoleltaan, jolloin tunneli valmistuu nopeammin. Valmis tunneli on leveä, ja sitä kuljetaan first person -kameralla kuten muutakin maanalaista. Tikkaat vievät naapurin autotalliin.
-- Teleporttiase avaa kartan, josta valitaan kohde hiirellä, kosketuksella tai ohjaimen kursorilla. Pelin pitää hyväksyä paikka: sen on oltava kartalla ja käveltävissä (ei seinän sisällä).
-
-### Muutokset
-- Lentokenttä on siirretty kylän lähelle (noin x=−88, z=−92), jotta sinne pääsee jalan tai autolla.
-- Lentokone näyttää enemmän oikealta koneelta: runko ikkunoineen, viistot siivet, pyrstö ja sivuvakaajat, moottorit, laskutelineet, ohjaamon lasit ja yksinkertainen maalaus.
-- Autotallin salaluukun vipu on sivuseinällä, ei luukun kohdalla, jotta siihen ei osu vahingossa.
-- Tästä versiosta alkaen jokaisen päivityksen mukana tulee nämä suomenkieliset julkaisutiedot (aula ja RELEASE_NOTES.md).
-
-### Korjaukset
-- Seinien läpi ei enää pidä päästä kävelemään (talo, autotalli, sirkus ja muut rakennukset). Myös reitti salaluukusta maan alle on korjattu.
-- Maanalaiset käytävät ja köysisilta ovat leveämpiä, jotta kukaan ei jää jumiin.
-- Sirkuksesta poistuttaessa ilmestytään aivan teltan oven eteen, ei kauas sivuun.
-- Konsolivirhe `wrapToMoon is not defined` aseissa on poistettu.
