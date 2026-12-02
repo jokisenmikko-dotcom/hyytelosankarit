@@ -2,6 +2,18 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.9
+
+### Lisäykset
+- Matikkapelin kysymyspankki on laajennettu: jokaisesta aiheesta (luokat 3–4 ja kaikki Edistynyt-aiheet, kuten murtoluvut, desimaalit, prosentit, negatiiviset luvut, yhtälöt, potenssit, juuret, lausekkeet, yhtälöparit, funktiot, polynomit, Pythagoraan lause, trigonometria, joukko-oppi, geometria, mitat, sanalliset ja kertotaulut) saadaan noin 30–50 erilaista kysymystä. Kysymyksissä on vaihtelevia suomenkielisiä sanamuotoja, ei pelkkiä lukujen vaihdoksia.
+- Peli muistaa kunkin pelaajan äskettäin näkemät kysymykset aiheittain. Tallenne on avaimessa `tvgames` (kenttä `math.seen`) ja siirtyy viennissä ja tuonnissa. Uusi kierros ei toista edellisen kierroksen kysymyksiä. Kun pankki on kierretty, se sekoitetaan uudelleen.
+
+### Muutokset
+- Julkaisutiedot näyttävät nyt versiot 3.9, 3.8 ja 3.7.
+
+### Korjaukset
+- Samalla kierroksella saattoi tulla samoja kysymyksiä (esimerkiksi kaikki viisi murtolukutehtävää identtisiä), koska joissain aiheissa oli vain muutama valmis kysymys eikä kierroksen sisällä estetty toistoa. Nyt sama kysymys ei toistu kierroksen aikana (vertailu normalisoidun tekstin ja vastauksen perusteella).
+
 ## Versio 3.8
 
 ### Lisäykset
@@ -30,20 +42,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 
 ### Korjaukset
 - GitHub-osoitteessa tulokset näyttivät tyhjiltä, koska selaimen muisti on eri kuin tietokoneella tiedostosta avatussa pelissä. Nyt tulokset voi siirtää viennillä ja tuonnilla, ja ne säilyvät tällä sivulla tällä laitteella. Päivitä ensin vanha pelikansio versioon 3.7 (sama paikka), vie tulokset, avaa GitHub-peli ja tuo tiedosto. Tarkemmat askeleet ovat tiedostossa SAVE_FORMAT.md.
-
-## Versio 3.6
-
-### Lisäykset
-- TV:ssä on uusi **ristinolla**-peli: kaksi pelaajaa samalla koneella tai tietokonetta vastaan. Pelataan näppäimistöllä, peliohjaimella tai kosketuksella, suomeksi.
-- TV:ssä on uusi **matikkapeli**: hauskoja testejä Suomen opetussuunnitelman (OPS 2014) mukaan luokille 3–4 (noin 8–10 v): kertotaulut, yhteen- ja vähennyslasku, jakolasku, murtolukujen alkeet, mittayksiköt, geometria ja sanalliset tehtävät. **Edistynyt**-alueella on lyhyitä oppitunteja ja testejä 11–14-vuotiaille (luokat 5–8): murtoluvut, desimaalit, prosentit, negatiiviset luvut, yhtälöt, potenssit sekä geometria ja pinta-alat. Palaute on kannustavaa, ei ankaraa.
-- Maanalainen **kiviovi** erottuu selvästi jo ennen avaamista: lämmin värinen kivi, kultainen kehys, hehku, nuoli ja kyltti. Lähellä näkyy myös vihje.
-- Pelikarttaa on laajennettu (raja 315 → 400). Vanhat paikat toimivat ennallaan; minikartta ja teleportin karttavalinta seuraavat uutta rajaa.
-
-### Muutokset
-- TV-kanavat: Hyytelö-Kakkonen on korvattu ristinollalla ja Pikkuväen uutiset matikkapelillä. Pomppupallo ja Kuutiojuoksu säilyvät.
-- Julkaisutiedot näyttävät nyt versiot 3.6, 3.5 ja 3.4.
-
-### Korjaukset
-- Lentokentän ympärillä ollut näkymätön este on poistettu. Koneeseen pääsee kävellen pihalta, ja koneen nokka osoittaa kiitotien ja matkan suuntaan.
-- Kun TV-peli alkaa, kamera ja pelinäkymä vievät pelaajan television ääreen (ei olohuoneen sohvan eteen).
-
