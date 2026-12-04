@@ -2,6 +2,20 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.10
+
+### Lisäykset
+- Tabletti- ja puhelinversiossa on isot, peukalolle sopivat toimintanapit liikutatin rinnalla. Aina näkyvissä ovat Hyppy, Käytä, Lompakko, Kartta, Kamera ja Valikko. Lisäksi näkyvät tarvittaessa Nouse (sohvalta), Kanava (TV), Nouse kyytiin / Poistu (ajoneuvo), Juokse, Ase, Vaihda, Liuku ja Syö.
+- Sohvalta pääsee ylös Nouse-napilla. Aiemmin nousu onnistui vain Backspace-näppäimellä, jota tabletissa ei ole.
+- Napit toimivat yhtä aikaa tatin kanssa (useampi sormi). Ne näkyvät vain kosketuslaitteilla.
+
+### Muutokset
+- Toimintanapit on sijoitettu oikealle (tai kahden pelaajan tabletissa kummankin puolen kulmaan), puoliksi läpinäkyvinä ja isommalla tekstillä. TV-ruutu jättää tilaa kulmanapeille.
+- Julkaisutiedot näyttävät nyt versiot 3.10, 3.9 ja 3.8.
+
+### Korjaukset
+- Tabletissa näkyivät usein vain tatit: toimintanapit olivat kapeassa pystyrivissä, jäivät TV-ruudun alle tai niiden tekstit katkesivat, eikä sohvalta päässyt ylös ilman näppäimistöä.
+
 ## Versio 3.9
 
 ### Lisäykset
@@ -29,16 +43,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 
 ### Korjaukset
 - Pienellä TV-ruudulla pitkät oppitunnit olisivat jääneet ahtaiksi; opiskelu tapahtuu nyt isossa ruudussa pelin sisällä.
-
-## Versio 3.7
-
-### Lisäykset
-- Tulokset, nimet, kolikot, possu, tavarat ja asetukset tallentuvat tälle laitteelle versioituna. Selainta pyydetään pitämään tallenne pysyvänä; tila näkyy Asetuksissa.
-- Asetuksissa on **Vie tulokset** (lataa tiedoston `hyytelosankarit_tulokset_YYYY-MM-DD.json`; iPhonessa ja iPadissa voi myös kopioida tekstin) ja **Tuo tulokset** (tiedosto tai liitetty teksti). Tuonti yhdistää: parhaat pisteet säilyvät, mitään ei pyyhitä. Virheellinen tiedosto hylätään selkeällä suomenkielisellä viestillä.
-- Tallennemuoto on suunniteltu tulevaa kotiverkon synkkaa varten (esim. Proxmox LXC). Ohje: SAVE_FORMAT.md.
-
-### Muutokset
-- Julkaisutiedot näyttävät nyt versiot 3.7, 3.6 ja 3.5.
-
-### Korjaukset
-- GitHub-osoitteessa tulokset näyttivät tyhjiltä, koska selaimen muisti on eri kuin tietokoneella tiedostosta avatussa pelissä. Nyt tulokset voi siirtää viennillä ja tuonnilla, ja ne säilyvät tällä sivulla tällä laitteella. Päivitä ensin vanha pelikansio versioon 3.7 (sama paikka), vie tulokset, avaa GitHub-peli ja tuo tiedosto. Tarkemmat askeleet ovat tiedostossa SAVE_FORMAT.md.
