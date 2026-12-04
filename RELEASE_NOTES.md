@@ -2,6 +2,34 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.11
+
+### Lisäykset
+- Kuntosali jokaisen kodin viereen (talon länsipuolelle): penkkipunnerrus, juoksumatto ja nyrkkeilysäkki. Treeni antaa urheilupisteen, ja pisteet näkyvät tulostaulussa.
+- Kellarin kuntosali: kotisalin nurkassa ovat portaat alas. Kellarissa on kuusi laitetta (myös kiipeilyköysi, soutulaite ja renkaat).
+- Kodin takapihalla on jalkapallomaali ja pallo, koripallokori ja heittopaikka (tähtäysmittari ja maalitaulu 0–3 p). Maalit, korit ja heitot menevät tulostauluun.
+- Salaluola koko kartan alla: autotallin nurkan tikkailta pääsee omaan luolaan, ja kaivaa voi mihin suuntaan tahansa koko kartan alueella (pidä Käytä pohjassa). Kun kaksi luolaa kohtaa, ne yhdistyvät, ja kaikki niiden kaivajat voivat käyttää toistensa tunneleita ja tikkaita. Luola tallentuu.
+- Ravintola Reina (keskustassa, entisen varikon paikalla): maailman paras pizza Amerikano, juomiksi Kokis, Vesi tai Maito ja jälkiruoaksi tikkari. Maksu lompakosta, ja ruoka täyttää nälkämittarin.
+- Kikkailuradalla on kaksi rautakeinua. Keinuun istutaan, vauhtia lisätään tatilla tai nuolella, ja Hyppy hyppää kyydistä. Pitkästä keinuhypystä saa kikkailupisteitä.
+- Kodin TV:n kanava 5 "Keyboard": kymmensormiharjoittelu ulkoisella näppäimistöllä. Tasot etenevät kotirivistä suomenkielisiin sanoihin, ja pisteet tulevat tarkkuudesta ja nopeudesta (myös ä, ö ja å).
+- Kodin TV:n kanava 6 "Ford": piirretty, väkivallaton rakennusmätke. Kerää puuta ja kiveä, rakenna seiniä ja ramppeja, vaahdota botit vaahtopyssyllä ja pysy kutistuvan myrskyn sisällä. Toimii näppäimistöllä, ohjaimella ja kosketuksella.
+- Tabletin TV-napit: ◀ Kanava, Kanava ▶, nuolet, OK ja Takaisin. Lisäksi kanavakohtaiset napit: matikan numerot ja ⌫, kuutiojuoksun Hyppy, Fordin Ammu/Seinä/Ramppi sekä Keyboardin ⌨️-nappi, joka avaa näyttönäppäimistön.
+- Kosketuksen Käytä-nappi kertoo, mitä se tekee (Treenaa, Potkaise, Tilaa ruokaa, Keinu, Kaiva, Salaluolaan…).
+
+### Muutokset
+- Portaalit ja varikot on poistettu koko pelistä.
+- PS5- tai Xbox-ohjain toimii myös tabletissa ja puhelimessa. Kun ohjainta käytetään, saman pelaajan kosketusnapit pienenevät ja himmenevät, ja ne palaavat täysikokoisiksi heti kosketuksesta.
+- Ohjaimet jaetaan automaattisesti ensin, ja näppäimistösarjat (WASD, nuolet) seuraaville pelaajille. Esimerkiksi 4 pelaajaa = P1 Xbox, P2 PS5, P3 WASD, P4 nuolet.
+- TV-kanavia on nyt kuusi.
+
+### Korjaukset
+- PS5-ohjaimen oikea tatti oikealle ei enää tulita. Oikea tatti on vain kamera, ja vain R2 / RT tulittaa.
+- Lentokohteissa (Kiina, Egypti, Japani, Yhdysvallat, Ruotsi) muurit, patsaat, pyramidit, linnat ja muut esteet ovat kiinteitä. Ennen niiden läpi käveli.
+- Lentoauto ei enää uppoa Palikkamaan maahan, vaan laskeutuu palikoiden päälle.
+- Kodin ympärille istutetut puut eivät enää kasva autotallien tai talojen sisällä. Testi varmistaa, ettei yksikään puu ole rakennuksen sisällä.
+- Kun ohjain on kytketty, näppäimistöpelaajat ohjaavat taas omia hahmojaan.
+- Ei-standardi PS-ohjain (L2/R2 akseleilla) ei enää pyöritä kameraa itsestään.
+
 ## Versio 3.10
 
 ### Lisäykset
@@ -27,19 +55,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 
 ### Korjaukset
 - Samalla kierroksella saattoi tulla samoja kysymyksiä (esimerkiksi kaikki viisi murtolukutehtävää identtisiä), koska joissain aiheissa oli vain muutama valmis kysymys eikä kierroksen sisällä estetty toistoa. Nyt sama kysymys ei toistu kierroksen aikana (vertailu normalisoidun tekstin ja vastauksen perusteella).
-
-## Versio 3.8
-
-### Lisäykset
-- TV:n matikkapelissä Edistynyt-alue kattaa nyt koko yläkoulun (luokat 7–9, OPS 2014): trigonometrian alkeet (sini, kosini, tangentti suorakulmaisessa kolmiossa ja Pythagoraan lause), algebra (lausekkeet, yhtälöt, yhtälöparit, funktiot ja suora, potenssit, juuret, polynomien alkeet) sekä joukko-oppi (joukot, osajoukot, yhdiste, leikkaus, erotus ja Vennin diagrammit). Oppitunneissa on selkeä selitys, työstetyt esimerkit ja vihjeelliset tehtävät. Tehtävät arvotaan, jotta ne eivät toistu heti.
-- Oppitunnit ja testit avautuvat isoon, TV-kehyksellä varustettuun ruutuun, jotta teksti on luettava 14 tuuman läppärillä, tabletilla ja puhelimella.
-- Suorituksista saa matikkapisteitä pistetaulukkoon (pelaajan nimen mukaan, sama tallenne kuin muilla tuloksilla). Tietyissä rajoissa saa merkkejä, arvonimiä ja palkintohattuja (Laskupipo, Tohtorinhattu) sekä myöhemmin hohtavan jäljen. Saman helpon testin uusiminen tuottaa vähemmän pisteitä.
-
-### Muutokset
-- Aulan osiot Uutta, Julkaisutiedot ja Asetukset siirrettiin sivun alalaitaan, jotta pelin voi aloittaa suoraan perusasetuksista ja nimistä.
-- Aloita-nappi pysyy näkyvissä sivun ylälaidassa, kun selaa alaspäin (tietokone, iPad ja puhelin). Se ei peitä nimikenttiä.
-- Pelitilojen nimet ovat nyt **Kyläseikkailu** (tutki maailmaa, tee töitä ja kerää kolikoita; ei voittajaa) ja **Pistetaisto** (aloitus areenalta vastakkain; enemmän pisteitä voittava).
-- Julkaisutiedot näyttävät nyt versiot 3.8, 3.7 ja 3.6.
-
-### Korjaukset
-- Pienellä TV-ruudulla pitkät oppitunnit olisivat jääneet ahtaiksi; opiskelu tapahtuu nyt isossa ruudussa pelin sisällä.
