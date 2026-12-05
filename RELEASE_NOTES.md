@@ -2,6 +2,25 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.12
+
+### Lisäykset
+- Jokainen pelaaja voi aloittaa pelin omalta aulapuoliskoltaan (puoliskon oma, aina näkyvä Aloita-nappi). Muut jatkavat valintojaan omilla puoliskoillaan ja liittyvät myöhemmin samaan, jo käynnissä olevaan maailmaan.
+- Myöhemmin liittyvä pelaaja valitsee nimen, hahmon, auton ja värit omassa ruudunosassaan. Aloita (tai ohjaimen A) tuo hänet omalle sohvalleen samaan peliin, ja valinnat tallentuvat.
+- Yksittäinen pelaaja voi palata omalle aulapuoliskolleen (Valikko → "🚪 Vain P2 aulaan") ilman, että muiden peli keskeytyy. Takaisin pääsee samalla tavalla.
+- Matikkapelin tehtävärivillä on "◀ Valikkoon"-nappi.
+
+### Muutokset
+- Jokaisella pelaajalla on oma Hyytelö-TV. Jaetulla ruudulla TV ja opiskelunäkymä aukeavat vain sen pelaajan ruudunosaan, eivätkä ne enää kavenna toisen pelaajan näkymää. Kaksi pelaajaa voi pelata eri kanavia yhtä aikaa. Yksinpelissä TV on edelleen koko ruudun kokoinen.
+- Näppäimistön syöte menee oikean pelaajan TV:lle: WASD-pelaajan näppäimet hänen TV:lleen, nuolet ja numerot nuolipelaajan TV:lle.
+- Tabletin TV-napit ovat nyt kapea nauha TV:n alareunassa, eivätkä ne peitä tehtäviä tai vastauksia. Nauhassa näkyvät vain kanavan tarvitsemat napit: matikassa vain ◀ Kanava, Kanava ▶ ja Nouse (vastaukset napautetaan suoraan), kuutiojuoksussa Hyppy ja Fordissa liike- ja rakennusnapit. Ilman kosketusnäyttöä nauhaa ei näytetä.
+- Kun yksi pelaaja on vielä aulassa, pelissä oleva saa isomman osan ruudusta (64/36). Liittymisen jälkeen jako palaa tasan.
+
+### Korjaukset
+- Tabletin TV-napit eivät enää peitä matikkapelin tekstejä.
+- Jaetulla ruudulla TV ei enää keskity koko näytön mukaan.
+- TV-pelaajan numeronäppäimet eivät enää vahingossa liitä aulassa odottavaa pelaajaa peliin.
+
 ## Versio 3.11
 
 ### Lisäykset
@@ -43,15 +62,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 
 ### Korjaukset
 - Tabletissa näkyivät usein vain tatit: toimintanapit olivat kapeassa pystyrivissä, jäivät TV-ruudun alle tai niiden tekstit katkesivat, eikä sohvalta päässyt ylös ilman näppäimistöä.
-
-## Versio 3.9
-
-### Lisäykset
-- Matikkapelin kysymyspankki on laajennettu: jokaisesta aiheesta (luokat 3–4 ja kaikki Edistynyt-aiheet, kuten murtoluvut, desimaalit, prosentit, negatiiviset luvut, yhtälöt, potenssit, juuret, lausekkeet, yhtälöparit, funktiot, polynomit, Pythagoraan lause, trigonometria, joukko-oppi, geometria, mitat, sanalliset ja kertotaulut) saadaan noin 30–50 erilaista kysymystä. Kysymyksissä on vaihtelevia suomenkielisiä sanamuotoja, ei pelkkiä lukujen vaihdoksia.
-- Peli muistaa kunkin pelaajan äskettäin näkemät kysymykset aiheittain. Tallenne on avaimessa `tvgames` (kenttä `math.seen`) ja siirtyy viennissä ja tuonnissa. Uusi kierros ei toista edellisen kierroksen kysymyksiä. Kun pankki on kierretty, se sekoitetaan uudelleen.
-
-### Muutokset
-- Julkaisutiedot näyttävät nyt versiot 3.9, 3.8 ja 3.7.
-
-### Korjaukset
-- Samalla kierroksella saattoi tulla samoja kysymyksiä (esimerkiksi kaikki viisi murtolukutehtävää identtisiä), koska joissain aiheissa oli vain muutama valmis kysymys eikä kierroksen sisällä estetty toistoa. Nyt sama kysymys ei toistu kierroksen aikana (vertailu normalisoidun tekstin ja vastauksen perusteella).
