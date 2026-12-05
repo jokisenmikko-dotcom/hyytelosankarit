@@ -2,6 +2,23 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.13
+
+### Lisäykset
+- Kodin TV:n uusi kanava 7 "Tiede-taiat": kahdeksan fysiikan ja kemian taikatemppua 8–10-vuotiaille. Kokeet ovat Sateenkaarilasi (nesteiden kerrokset), Kelluva muna, Taikapallo (staattinen sähkö ja vesisuihku), Pippuri ja saippua, Tulivuori, Kynttilä ja vesi, Kääntyvä nuoli ja Värinvaihtomehu.
+- Jokaisessa kokeessa pelaaja arvaa ensin ("Mitä luulet tapahtuvan?"), tekee kokeen itse ruudulla, lukee "Miksi näin käy?" -selityksen ja vastaa pieneen tietovisaan. Pisteet tulevat kokeesta, oikeasta arvauksesta ja oikeasta vastauksesta (kertaus antaa vähemmän).
+- Tulivuori, Kynttilä ja vesi sekä Värinvaihtomehu muistuttavat: "Kokeile oikeasti aikuisen kanssa!"
+- Tulostauluun tuli uusi Tiede-ryhmä (🔬 tiedepisteet, tehdyt kokeet, oikeat arvaukset ja vastaukset).
+- Kodin etuseinällä on kyltti "Tervetuloa kotiin <pelaajan nimi>". Kyltti käyttää aulan nimeä ja päivittyy, jos nimi vaihtuu. Myöhemmin liittyvä pelaaja saa myös oman nimensä kylttiin.
+
+### Muutokset
+- Peli alkaa ulkona: jokainen pelaaja seisoo muutaman metrin päässä oman kotinsa etuovesta, katse taloa kohti. Aiemmin pelaaja alkoi sohvalta TV:n ääressä. Myöhemmin liittyvä pelaaja ilmestyy samaan paikkaan. Sohvalle pääsee kuten ennenkin Käytä-napilla.
+- TV-kanavia on nyt seitsemän. Tiede-taiat toimii kosketuksella (kaikki napautetaan ruudulta, nauhassa vain ◀ Kanava, Kanava ▶ ja Nouse), näppäimistöllä (nuolet + Enter tai Välilyönti, E takaisin) ja ohjaimella (tatti + A). Se mahtuu jaetulla ruudulla jokaisen pelaajan omaan TV:hen.
+- Reinan ruokalista on Amerikano, Kokis, Vesi, Maito ja tikkari. Leipää tai muuta alkupalaa ei ole.
+
+### Korjaukset
+- Enter-näppäin ei enää poistu yksinpelistä aulaan. Enter hyväksyy valikossa vain, kun valikko on auki, ja se toimii TV-pelien OK-näppäimenä.
+
 ## Versio 3.12
 
 ### Lisäykset
@@ -48,17 +65,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 - Kodin ympärille istutetut puut eivät enää kasva autotallien tai talojen sisällä. Testi varmistaa, ettei yksikään puu ole rakennuksen sisällä.
 - Kun ohjain on kytketty, näppäimistöpelaajat ohjaavat taas omia hahmojaan.
 - Ei-standardi PS-ohjain (L2/R2 akseleilla) ei enää pyöritä kameraa itsestään.
-
-## Versio 3.10
-
-### Lisäykset
-- Tabletti- ja puhelinversiossa on isot, peukalolle sopivat toimintanapit liikutatin rinnalla. Aina näkyvissä ovat Hyppy, Käytä, Lompakko, Kartta, Kamera ja Valikko. Lisäksi näkyvät tarvittaessa Nouse (sohvalta), Kanava (TV), Nouse kyytiin / Poistu (ajoneuvo), Juokse, Ase, Vaihda, Liuku ja Syö.
-- Sohvalta pääsee ylös Nouse-napilla. Aiemmin nousu onnistui vain Backspace-näppäimellä, jota tabletissa ei ole.
-- Napit toimivat yhtä aikaa tatin kanssa (useampi sormi). Ne näkyvät vain kosketuslaitteilla.
-
-### Muutokset
-- Toimintanapit on sijoitettu oikealle (tai kahden pelaajan tabletissa kummankin puolen kulmaan), puoliksi läpinäkyvinä ja isommalla tekstillä. TV-ruutu jättää tilaa kulmanapeille.
-- Julkaisutiedot näyttävät nyt versiot 3.10, 3.9 ja 3.8.
-
-### Korjaukset
-- Tabletissa näkyivät usein vain tatit: toimintanapit olivat kapeassa pystyrivissä, jäivät TV-ruudun alle tai niiden tekstit katkesivat, eikä sohvalta päässyt ylös ilman näppäimistöä.
