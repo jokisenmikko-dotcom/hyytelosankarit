@@ -1,0 +1,211 @@
+Hyytelösankarit 3.14
+====================
+
+UUTTA 3.14
+----------
+• Kartan sivulla on lista paikoista, joiden oven eteen voi siirtyä klikkaamalla.
+• Vuorokausi vaihtuu noin 20 minuutissa. Yöllä autojen valot ja pelaajien otsalamput syttyvät itsestään. Asetus "Vuorokauden vaihtuminen: Päällä/Pois".
+• Tabletilla ohjeissa näkyy kosketusnappeja kirjainten sijaan. Keyboard-pelissä on tabletilla ruutunäppäimistö (å ö ä).
+• Alkuvalikossa jokaisella pelaajalla on oma puolisko, jota hän selaa omalla ohjaimellaan.
+• TV:n matikkapelissä on noin 10× enemmän vaihtelua.
+
+Hyytelösankarit 3.13
+====================
+
+UUTTA 3.13
+----------
+• Uusi TV-kanava Tiede-taiat: kahdeksan fysiikka- ja kemiataikaa (arvaa, kokeile, opi miksi, tietovisa). Kolme kokeista pitää oikeasti tehdä aikuisen kanssa.
+• Peli alkaa ulkona oman kodin edessä, ja kodin seinällä on kyltti "Tervetuloa kotiin <nimi>".
+• Reinassa ei ole leipää eikä alkupalaa. Enter ei enää poistu yksinpelistä.
+
+UUTTA 3.12
+----------
+• Jokainen pelaaja voi aloittaa omalta aulapuoliskoltaan, ja muut voivat liittyä samaan peliin myöhemmin. Yksittäinen pelaaja voi myös palata aulaan.
+• Kahdella pelaajalla on erilliset TV:t omissa ruudunosissaan, ja kumpikin voi pelata eri kanavaa.
+• Tabletin TV-napit ovat kapea nauha TV:n alareunassa, ja nauhassa näkyvät vain kanavan tarvitsemat napit (matikassa vain kanavanvaihto).
+
+UUTTA 3.11
+----------
+• Kuntosali kodin vieressä ja kellarissa. Kodin takapihalla on jalkapallo, koripallo ja heittopaikka, ja pisteet menevät tulostauluun.
+• Salaluola koko kartan alla: kaiva mihin vain. Kun luolat kohtaavat, ne yhdistyvät.
+• Ravintola Reina: Amerikano-pizza, Kokis, Vesi, Maito ja tikkari.
+• Kikkailuradalla on kaksi rautakeinua.
+• Uudet TV-kanavat: Keyboard (näppäilyharjoitus) ja Ford (piirretty rakennusmätke).
+• Tabletissa on TV-napit (Kanava, OK, Takaisin…), ja PS5- tai Xbox-ohjain toimii tabletissa.
+• Korjattu: PS5:n oikea tatti ei enää tulita. Lentokohteiden esteet ovat kiinteitä. Lentoauto ei uppoa Palikkamaahan. Puut eivät kasva tallien sisällä. Näppäimistö ja ohjaimet toimivat yhtä aikaa. Portaalit ja varikot on poistettu.
+
+Aiemmat versiot:
+
+Hyytelösankarit 3.10
+====================
+
+UUTTA 3.10
+----------
+• Tabletti- ja puhelinversiossa on isot toimintanapit tattsien rinnalla: Hyppy, Käytä, Nouse, Kanava, Lompakko, Kartta, Kamera, Valikko, sekä Juokse, Ase ja Vaihda.
+• Sohvalta pääsee ylös Nouse-napilla (aiemmin vain Backspace).
+• Napit näkyvät vain kosketuslaitteilla; näppäimistö ja peliohjain toimivat ennallaan.
+
+Aiemmat versiot:
+
+Hyytelösankarit 3.9
+===================
+
+UUTTA 3.9
+---------
+• TV:n matikkapelissä sama kysymys ei toistu saman kierroksen aikana.
+• Jokaisesta aiheesta (luokat 3–4 ja kaikki Edistynyt-aiheet) on noin 30–50 erilaista kysymystä.
+• Uusi kierros ei toista edellisen kierroksen kysymyksiä. Nähdyt kysymykset tallentuvat pelaajittain ja aiheittain (Vie/Tuo).
+
+Aiemmat versiot:
+
+Hyytelösankarit 3.8
+===================
+
+UUTTA 3.8
+---------
+• Aulan Uutta, Julkaisutiedot ja Asetukset ovat sivun lopussa. Aloita-nappi kelluu ylhäällä, kun selaat.
+• Pelitilat: Kyläseikkailu (työt ja tutkiminen) ja Pistetaisto (pistekisa areenalla).
+• TV:n matikassa koko yläkoulu (7.–9. lk): trigonometria, algebra, joukko-oppi. Oppitunnit avautuvat isoon ruutuun. Pisteet ja merkit tallentuvat pistetaulukkoon.
+
+Aiemmat versiot:
+
+Hyytelösankarit 3.7
+===================
+
+UUTTA 3.7
+---------
+• Tulokset ja tavarat tallentuvat laitteelle versioituna (pysyvä tallennus pyydetään selaimelta).
+• Asetukset: Vie tulokset (JSON-tiedosto tai kopio) ja Tuo tulokset (tiedosto tai liitetty teksti). Tuonti yhdistää, ei pyyhi.
+
+Aiemmat versiot:
+
+Hyytelösankarit 3.6
+===================
+
+Avaa index.html selaimessa (tietokone) tai asenna kotiin ohjeella MOBIILI_ASENNUS.md.
+Julkaisutiedot: RELEASE_NOTES.md (myös aulassa).
+
+UUTTA 3.6
+---------
+• Karttaa on laajennettu, ja lentokentän näkymätön este on poistettu – koneeseen pääsee kävellen.
+• Lentokoneen nokka osoittaa kiitotien suuntaan.
+• TV-peliin siirrytään kunnolla (kamera ja pelinäkymä).
+• TV:ssä ristinolla (kaksi pelaajaa tai tietokonetta vastaan) ja matikkapeli (luokat 3–4 sekä edistynyt 11–14 v).
+• Maanalainen kiviovi erottuu selvästi jo ennen avaamista.
+
+Aiemmat versiot:
+
+Hyytelösankarit 3.5
+===================
+
+Avaa index.html selaimessa (tietokone) tai asenna kotiin ohjeella MOBIILI_ASENNUS.md.
+Julkaisutiedot: RELEASE_NOTES.md (myös aulassa).
+
+UUTTA 3.5
+---------
+• Puhelin ja tabletti: virtuaaliohjain, toimintanapit ja kameran pyöritys sormella.
+• Puhelimessa oletuksena 1 pelaaja; tabletissa vaakaan 2 pelaajaa (omat puolet).
+• Näppäimistö ja ohjaimet toimivat tietokoneella ennallaan.
+• Mobiili-grafiikka (automaattisesti kosketuslaitteilla): kevyt, ei varjoja.
+• Asennettava kotinäyttöön (PWA), toimii ilman nettiä ensimmäisen latauksen jälkeen.
+
+Aiemmat versiot:
+
+Hyytelösankarit 3.4
+===================
+
+Avaa index.html Chromessa / Edgessä / Bravessa. Toimii ilman nettiä (three.js mukana).
+Pelaajille suunnatut julkaisutiedot: RELEASE_NOTES.md (myös aulassa).
+
+UUTTA 3.4
+---------
+• Seinien läpi ei enää kävellä (talo, autotalli, sirkus, maanalainen). Käytävät leveämpiä.
+• Sirkuksesta tullaan ulos aivan teltan oven eteen.
+• Lentokenttä on kylän lähellä (x=−88, z=−92); kone näyttää enemmän oikealta lentokoneelta.
+• Autotallin salaluukun vipu on sivuseinällä (ei vahinkoklikkauksia).
+• Reseptilista täyttyy vihreäksi aineksien mukaan; jääkaapissa on mausteet.
+• Valmis ruoka ilmestyy ruokapöytään – istu ja syö.
+• Jokaisella hahmolla on oma lompakko (P1: B, P2: −, ohjain: View/Create).
+• Maan alla merkitty naapuritunneli, jota voi kaivaa lapiolla molemmista päistä.
+• Teleporttiase: valitse kohde kartalta (käveltävä paikka).
+
+Aiemmat versiot:
+
+UUTTA 3.3
+---------
+• Sujuvampi grafiikka: kaukaiset sisätilat (maan alla, sirkus, observatorio)
+  päivitetään vain kun joku on lähellä; kuvapistetiheys rajataan laatutason mukaan.
+  F3 näyttää FPS:n ja piirtokutsut (pois päältä oletuksena).
+• Sisällä kotona, autotallissa ja salaluukussa kamera on automaattisesti
+  first person, ulkona palaa normaaliin. Sohvalta nouseminen ei jää TV-pöytään.
+• Maan alle lisää juttuja joka huoneeseen: arkku, salainen kirjahylly,
+  karttavinkki ja vipupalapeli (palkinnoissa yhä 60 s jäähtyminen ja rahakatto).
+• Sirkus täytetty: viirit, valoketju, katsomo, popcorn- ja karkkikoju,
+  norsu Elli ja hylje Hilla.
+• Yhteinen lentokone (lännen kenttä): Kiina, Egypti, Japani, USA ja Ruotsi.
+  Kohde rakennetaan vain käynnin ajaksi; koneella pääsee myös kotiin.
+• Vuorokausi: yö ja tähdet (noin 6 min kierto). Pimeällä jokainen saa
+  automaattisesti otsalampun, joka sammuu aamulla. Yö ei ole liian pimeä.
+
+Aiemmat versiot:
+
+UUTTA 3.2
+---------
+• Aulan kortti "Uutta v3.1": 12 yhteistyöpaikkaa ja karttavihjeet (sulje ohjaimen B:llä)
+• Salaluukku autotallin takaseinän vivusta (hillitty, ei hehkuvaa kylttiä)
+  – tikkaat Indiana Jones -henkiseen maanalaiseen: kivikäytävät, kammiot,
+    köysisilta, lyhdyt, karttapöytä ja onnenpatsas (pieni aarre, jäähtyminen)
+  – takaisin ylös samoja tikkaita
+• Kuun tukikohdan merkkilippu: aja LRV:llä lipulle
+• Kuun observatorio käyttää jaettua rakennuskoodia; modulit rekisteröityvät H.define/H.when
+
+Aiemmat versiot:
+
+UUTTA 3.1
+---------
+12 yhteistyöideaa (erä A toimii myös yksin; erä B alkaa 2 pelaajalla):
+• Kylän yhteinen arkku (tori, 📦) – vie ja ota tavaroita
+• Auttamispisteet 🤝 pistetaulun rinnalla (ruoka, korjaus, pelastus, haravointi…)
+• Onnenketju: NPC:lle annettu ruoka antaa onnea myös lähimmälle kaverille
+• Kylän puutarha – kastele, korjaa sato, sato jaetaan
+• Talkoot: haravointi, lumenluonti ja sienestys kasvattavat kyläbonusta
+• Toripäivä: täyttäkää koju yhdessä, voitto jaetaan
+• Pelastuspartio (📡): kaveri jumissa kuussa, merellä tai sirkuksessa
+• Paraati / yhteislaulu: kävelkää reitti, konfettibonus
+• Yhteinen keittiöilta: iso resepti, aineksia vähintään 2 pelaajalta
+• Sirkusshow yhdessä (trapetsi, kanuuna, valot; 2 p = valot automaattiset)
+• Rakennusprojekti: silta, maja, majakka – jokainen tuo osia
+• Kuun tukikohta: kuski / korjaaja / energia (2 p = energia+korjaus)
+
+Aiemmat versiot:
+
+UUTTA 3.0
+---------
+• Lehtipuut (koivu, vaahtera) + putoavat lehdet; harava lähellä puita
+• Omenapuut kotien ympärillä — omenoita voi poimia ruoanlaittoon
+• Koteihin jääkaappi, hylly ja liesi; reseptilista (pizza, sushi, puuro…)
+  – ainekset jääkaapista/hyllystä/repusta; harmaat = puuttuu aineksia
+  – valmistuu itsestään → reppuun; syö / anna kaverille / anna NPC:lle (onni + rahaa + sydänilmapallo)
+• Torilta ainekset; ruokasieniä metsiköissä
+• Listat ohjaimella (menuPad): d-pad/tatti, A valitse, B sulje
+• Max 12 pelaajaa (split-screen skaalautuu)
+• Sirkus: ulkoteltta → iso sisätila (trapetsi, nuora, klovnit, jonglööri, kanuuna, trampoliini, eläimet, valot, rummut)
+
+Aiemmat versiot (2.9 refactor, 2.8, …) alla / git-tageissa.
+
+UUTTA 2.7
+---------
+• Kuutiojuoksu (TV ch4): osumat tarkennettu
+  – piikit = kolmio vs pelaajalaatikko (≈2 px anteeksi)
+  – kuutiesteet = tarkka AABB, päälle voi laskeutua
+  – hitbox vastaa piirrettyä muotoa (ei enää isoa näkymätöntä aluetta)
+• Rakettimatkat planeetoille korjattu
+  – kohdevalitsin museoraketissa JA oman pihan raketissa
+  – kiertoradalla matka valittuun kohteeseen käynnistyy automaattisesti (hyppy ohittaa odotuksen)
+  – Saturnus / Venus / Mars / muut BODIES-kohteet rakentuvat lazy-worldina
+• Paluu Maahan planeetan PALUU-alustalta (E)
+
+2.6/2.5/2.4 mukana.
+
+Ohjaus sohvalla: ohjain = TV-peli, Backspace = nouse.
+Raketti: E kyytiin → valitse planeetta → odota kiertorata / kotiraketti lentää heti.
