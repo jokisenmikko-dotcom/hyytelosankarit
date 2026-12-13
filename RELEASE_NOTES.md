@@ -2,6 +2,36 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.15
+
+### Lisäykset
+- Lentomatkojen kohteissa näkyy nyt oikeita kansalliskukkia ja kansalliseläimiä. Kiina: luumunkukka, pioni ja jättiläispandat. Egypti: lootus (sininen lumme) ja taivaalla kiertävät arokotkat. Japani: kirsikankukka, krysanteemi ja vihreät fasaanit. USA: ruusu, biisonit ja valkopäämerikotkat. Ruotsi: kissankello, hirvet ja mustarastaat. Kukat pysyvät paikallaan. Eläimet vaeltelevat, väistävät pelaajia ja seiniä, eikä niiden läpi pääse. Lähellä ruutuun tulee eläimen nimi ja hauska fakta.
+- Planeetoilla ja kuilla vaeltelee 14 lajia mielikuvituseläimiä (esim. Kraatterikonna, Usvahiippari, Punapupu, Painopallero, Rengasrusakko, Jääkalaotus, Metaanimato, Liekkiliero). Kun menet lähelle, eläin sanoo puhekuplassa jotain paikkaan sopivaa, juoksee karkuun ja tulee myöhemmin takaisin.
+- Jokaisella planeetalla on 3 luolaa, joiden pituus on 50–500 m. Pitkissä luolissa (250 m tai enemmän) on isoja saleja. Luola vie planeetan sisälle, ja syvyys näkyy ruudulla. Joka käynnillä luolassa on uudet, satunnaiset aarteet (31 erilaista outoa artefaktia, joista kultaraketti ja kruunu ovat harvinaisia).
+- Jokaisen luolan suulla on lapio. Ota se mukaan, niin voit kaivaa luolan ✨-kohdista lisää aarteita.
+- Reppu: aarteet menevät reppuun ja kulkevat mukana Maahan. Reppu tallentuu laitteelle. Kodin pihalla on 🏆 Aarrekaappi, josta näet kaikki aarteesi.
+- Jokaiselle planeetalle tuli 3 teeman mukaista hauskaa juttua (yhteensä 30), ja jokaisessa on tietoisku:
+  - Merkurius: Kraatteritrampoliini, Jättilämpömittari, Aurinkokello-karuselli
+  - Venus: Tulivuoripomppu, Happosadevarjo-kioski, Kaasugeysir
+  - Mars: Pölypyörre, Olympus-minimäki, Mönkijän jäljet
+  - Jupiter: Suuren punaisen pilkun karuselli, Jättivaaka, Io-tulivuoren näköistaideteos
+  - Saturnus: Rengaskaruselli, Kelluva kumiankka, Kuu-opaste: Titan
+  - Uranus: Kyljellään pyörivä karuselli, Jääpomppulinna, Vino lipputanko
+  - Neptunus: Myrskytuulitunneli, Sininen pyörremyrsky, Timanttisadekyltti
+  - Europa: Vesigeysir, Jääkalastusreikä, Jäätrampoliini
+  - Titan: Metaanilampi, Siipiloikka-alusta, Huygens-luotaimen muistomerkki
+  - Aurinko: Plasmasuihkulähde, Auringonpilkkukaruselli, Aurinkoenergiapaneeli
+
+### Muutokset
+- Planeettojen kartat ovat noin 6 kertaa entistä suurempia (säde noin 2,5-kertainen). Maasto on jaettu lohkoihin, ja kaukaiset lohkot sekä eläimet piilotetaan, jotta peli pysyy sujuvana myös tableteilla.
+- Kaikki uudet asiat toimivat kosketuksella (napin nimi kehotteessa, esim. [Käytä]), näppäimistöllä, ohjaimilla ja kahden pelaajan jaetulla ruudulla.
+- Ohjaimella valikoissa ristiohjaimen tai tatin pitäminen pohjassa toistaa liikkeen, ja tatti reagoi kevyempään painallukseen.
+
+### Korjaukset
+- Xbox-ohjain työpöydän Chromessa: kääntyminen tuntui vuoroin viiveiseltä ja vuoroin nykivältä, koska tasoitus laskettiin jokaisella lukukerralla (yli 10 kertaa ruudussa). Nyt tasoitus lasketaan kerran ruudussa ajan mukaan, ja suunnanvaihto on nopea.
+- Oikea liipaisin ampui jo kevyestä kosketuksesta. Nyt liipaisimet (RT ja LT) ovat analogisia ja laukeavat noin kolmanneksen painalluksella.
+- Kun ohjaimen valikko oli auki, tatti ja A-nappi liikuttivat ja hypyttivät pelaajaa valikon takana. Nyt peli ei liiku valikon ollessa auki, eikä valikon sulkenut painallus jatku hyppynä.
+
 ## Versio 3.14
 
 ### Lisäykset
@@ -38,22 +68,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 
 ### Korjaukset
 - Enter-näppäin ei enää poistu yksinpelistä aulaan. Enter hyväksyy valikossa vain, kun valikko on auki, ja se toimii TV-pelien OK-näppäimenä.
-
-## Versio 3.12
-
-### Lisäykset
-- Jokainen pelaaja voi aloittaa pelin omalta aulapuoliskoltaan (puoliskon oma, aina näkyvä Aloita-nappi). Muut jatkavat valintojaan omilla puoliskoillaan ja liittyvät myöhemmin samaan, jo käynnissä olevaan maailmaan.
-- Myöhemmin liittyvä pelaaja valitsee nimen, hahmon, auton ja värit omassa ruudunosassaan. Aloita (tai ohjaimen A) tuo hänet omalle sohvalleen samaan peliin, ja valinnat tallentuvat.
-- Yksittäinen pelaaja voi palata omalle aulapuoliskolleen (Valikko → "🚪 Vain P2 aulaan") ilman, että muiden peli keskeytyy. Takaisin pääsee samalla tavalla.
-- Matikkapelin tehtävärivillä on "◀ Valikkoon"-nappi.
-
-### Muutokset
-- Jokaisella pelaajalla on oma Hyytelö-TV. Jaetulla ruudulla TV ja opiskelunäkymä aukeavat vain sen pelaajan ruudunosaan, eivätkä ne enää kavenna toisen pelaajan näkymää. Kaksi pelaajaa voi pelata eri kanavia yhtä aikaa. Yksinpelissä TV on edelleen koko ruudun kokoinen.
-- Näppäimistön syöte menee oikean pelaajan TV:lle: WASD-pelaajan näppäimet hänen TV:lleen, nuolet ja numerot nuolipelaajan TV:lle.
-- Tabletin TV-napit ovat nyt kapea nauha TV:n alareunassa, eivätkä ne peitä tehtäviä tai vastauksia. Nauhassa näkyvät vain kanavan tarvitsemat napit: matikassa vain ◀ Kanava, Kanava ▶ ja Nouse (vastaukset napautetaan suoraan), kuutiojuoksussa Hyppy ja Fordissa liike- ja rakennusnapit. Ilman kosketusnäyttöä nauhaa ei näytetä.
-- Kun yksi pelaaja on vielä aulassa, pelissä oleva saa isomman osan ruudusta (64/36). Liittymisen jälkeen jako palaa tasan.
-
-### Korjaukset
-- Tabletin TV-napit eivät enää peitä matikkapelin tekstejä.
-- Jaetulla ruudulla TV ei enää keskity koko näytön mukaan.
-- TV-pelaajan numeronäppäimet eivät enää vahingossa liitä aulassa odottavaa pelaajaa peliin.
