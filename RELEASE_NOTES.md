@@ -2,6 +2,26 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.16
+
+### Lisäykset
+- Kartta toimii nyt kaikilla ohjaimilla. Xbox-ohjaimella ja muilla ohjaimilla kartta aukeaa ja sulkeutuu, kun View-nappia (Back) pidetään pohjassa noin puoli sekuntia. PS5-ohjaimella sama tehdään pitämällä Create-nappia pohjassa, ja kosketuslevy toimii kuten ennen. Lyhyt View/Create-painallus avaa edelleen lompakon. Näppäimistöllä kartta aukeaa M-näppäimellä (P2: NumPad /) ja tabletilla Kartta-napilla. Ruudun alareunassa näkyy pieni ohje, jossa lukee oman laitteen karttanappi.
+- Kartta aukeaa ja sulkeutuu pehmeästi liukuen. Listaa selataan ristiohjaimella tai tatilla, ja pohjassa pitäminen toistaa liikkeen. Valittu paikka näkyy korostettuna, ja kartalla näkyy sen merkki. Siirron jälkeen näkyy lyhyt kimallus ja häivytys. Kartta toimii pelaajakohtaisesti kahden pelaajan pelissä.
+- Kartta toimii nyt myös lentomatkakohteissa. Lista näyttää lentokoneen ja kohteen nähtävyydet.
+- Kissabongaus: maailmaan on piilotettu kissoja. Kun silität kissaa, se lasketaan mukaan. Löydettyjen kissojen määrä näkyy repussa (🐱 Kissabongaus). Kun löydät kaikki, saat palkinnon reppuun. Kissat on piilotettu planeetoille, Kuuhun, luoliin ja lentokohteisiin, joten etsi tarkkaan!
+- Taivaalla näkyy planeetoilla ja Kuussa kissan tähtikuvio.
+- Reppuun voi löytyä uusia kissan tavaroita: kissan kulkunen, taikalankakerä ja kissankorvapanta.
+- Lentokohteisiin tuli uusia juttuja: Japanissa onnenkissa, Egyptissä kissapatsas, Kiinassa punaiset lyhdyt, USA:ssa puistonpenkki ja Ruotsissa juhannussalko.
+
+### Muutokset
+- Puhekuplat rivittävät tekstin ja sovittavat kokonsa tekstin mukaan, joten teksti mahtuu kuplaan aina. Kuplissa on hyvä kontrasti (tumma teksti valkoisella), ja kirjasin pysyy luettavana myös puhelimella, tabletilla ja jaetulla ruudulla.
+- Puhekupla näkyy pidempään, noin 6–9 sekuntia tekstin pituuden mukaan, jotta lapset ehtivät lukea sen. Kun olento juoksee karkuun, kupla jää paikalleen eikä lennä pois ruudulta. Sama koskee eläinten ja muiden hahmojen puhekuplia.
+- Alkuvalikon versionumero tulee nyt yhdestä paikasta (version.js), joten se päivittyy aina julkaisun mukana.
+
+### Korjaukset
+- Alkuvalikon otsikon alla luki yhä "versio 3.14" ja Uutta-teksti kertoi versiosta 3.14, ja Julkaisutiedot-kohdassa luki "versio 3.14", koska numerot oli kirjoitettu niihin kiinteästi eikä niitä päivitetty julkaisuissa. Nyt siinä näkyy oikea versio, ja alkuvalikon alareunassa näkyy myös versionumero.
+- Saturnuksen ja muiden planeettojen olentojen puhekuplissa pitkä teksti ei mahtunut kuplaan, eikä sitä voinut lukea.
+
 ## Versio 3.15.1
 
 ### Lisäykset
@@ -48,23 +68,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 - Xbox-ohjain työpöydän Chromessa: kääntyminen tuntui vuoroin viiveiseltä ja vuoroin nykivältä, koska tasoitus laskettiin jokaisella lukukerralla (yli 10 kertaa ruudussa). Nyt tasoitus lasketaan kerran ruudussa ajan mukaan, ja suunnanvaihto on nopea.
 - Oikea liipaisin ampui jo kevyestä kosketuksesta. Nyt liipaisimet (RT ja LT) ovat analogisia ja laukeavat noin kolmanneksen painalluksella.
 - Kun ohjaimen valikko oli auki, tatti ja A-nappi liikuttivat ja hypyttivät pelaajaa valikon takana. Nyt peli ei liiku valikon ollessa auki, eikä valikon sulkenut painallus jatku hyppynä.
-
-## Versio 3.14
-
-### Lisäykset
-- Karttaan tuli sivulle lista rakennuksista ja paikoista (kodit, Reina, pizzapaikka, kuntosali, takapihat, lentokenttä, kikkailurata, Palikkamaa, kauppa, ilmapallo ja sirkus). Paikan klikkaaminen tai napauttaminen siirtää pelaajan turvalliseen vapaaseen kohtaan oven eteen, kasvot ovea kohti. Jos pelaaja on sohvalla tai autossa, hän nousee ensin. Lista toimii näppäimistöllä (nuolet + Enter), ohjaimella (ristiohjain/tatti + A) ja kosketuksella (isot napit), ja jokaisella pelaajalla on oma lista omassa ruudunosassaan.
-- Vuorokauden vaihtuminen: vuorokausi kestää oletuksena 20 minuuttia (muokattavissa), ja yö on lyhyt (noin 27 % vuorokaudesta). Yö on kuunsininen, ei koskaan täysin pimeä. Taivas, auringon ja kuun suunta sekä valon voimakkuus muuttuvat pehmeästi. Illalla autojen ajovalot ja pelaajien otsalamput syttyvät itsestään ja aamulla ne sammuvat. Yhdellä pelaajalla on enintään yksi oikea valo, muuten valo on edullinen hohtoefekti. Ruudun yläreunassa on kello.
-- Pelin alkuvalikossa on asetus "Vuorokauden vaihtuminen: Päällä/Pois". Kun se on pois, on aina päivä eikä valoja syty itsestään. Valinta tallentuu.
-- Kahden tai useamman pelaajan alkuvalikossa jokaisella pelaajalla on oma valikko omassa puoliskossaan. Valikkoa selataan pelaajan omalla ohjaimella (ristiohjain tai vasen tatti) tai näppäimistöllä (WASD / nuolet). Kohdistus näkyy värillisenä kehyksenä ja P1/P2-merkkinä, ja valikko vierii automaattisesti kohdistuksen mukana myös alareunan Aloita-nappeihin asti. A valitsee ja B palaa alkuun. Ohjain ei vaikuta toisen pelaajan puoliskoon. Tämä toimii yhteen v3.12:n itsenäisen aloituksen ja myöhäisen liittymisen kanssa.
-- TV:n Keyboard-peliin tuli tabletilla ruudulle suomalainen näppäimistö (mukana å, ö ja ä), kun fyysistä näppäimistöä ei ole. Kun laitteen oma näppäimistö aukeaa, peli sovittaa näkymän näkyvään alueeseen (visualViewport), joten sanat ja näppäimistö näkyvät yhä.
-- TV:n matikkapeliin tuli paljon lisää vaihtelua jokaiseen aiheeseen (Perus ja Edistynyt): uusia tehtäväpohjia ja sanamuotoja, sanallisia tehtäviä vaihtuvilla suomalaisilla nimillä ja tilanteilla, laajempia lukualueita sekä uusia tehtävämuotoja (puuttuva luku, vertailu, "mikä väite on totta", "mikä lasku antaa tuloksen", sanalliset tehtävät ja kuvalliset laskut). Väärät vaihtoehdot perustuvat tyypillisiin virheisiin. Jokainen vastaus tarkistetaan laskemalla se uudelleen.
-
-### Muutokset
-- Tabletilla ohjeissa ja vihjeissä ei enää näy näppäimistön kirjaimia, vaan kosketusnappien nimet, esimerkiksi [Käytä], [Hyppy], [Nouse], [Takaisin] ja [◀ Kanava ▶]. Jos tablettiin kytketään fyysinen näppäimistö tai ohjain, kirjain- tai ohjainmerkinnät palaavat.
-- Matikkapelin kysymykset voivat olla monirivisiä (esimerkiksi emojirivit kuvallisissa laskuissa).
-
-### Korjaukset
-- Matikkapelin syöttötehtävät, joiden vastaus oli desimaaliluku tai negatiivinen, muutetaan monivalinnaksi, koska TV:n numeronäppäimistössä on vain numerot.
-- Korjattu monivalinta, jossa sama väärä vaihtoehto saattoi näkyä kahdesti (esim. "Yhdistä termit: 2x + 2x").
-- Nimien taivutus korjattu konsonanttiin päättyvillä nimillä (esim. Alvarilla, Eliasilla).
-- Ohjaimen A ja B toimivat nyt kartan paikkalistassa.
