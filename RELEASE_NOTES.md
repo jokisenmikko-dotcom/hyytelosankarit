@@ -21,6 +21,7 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 ### Korjaukset
 - Alkuvalikon otsikon alla luki yhä "versio 3.14" ja Uutta-teksti kertoi versiosta 3.14, ja Julkaisutiedot-kohdassa luki "versio 3.14", koska numerot oli kirjoitettu niihin kiinteästi eikä niitä päivitetty julkaisuissa. Nyt siinä näkyy oikea versio, ja alkuvalikon alareunassa näkyy myös versionumero.
 - Saturnuksen ja muiden planeettojen olentojen puhekuplissa pitkä teksti ei mahtunut kuplaan, eikä sitä voinut lukea.
+- Tabletin Kartta-napin napautus ei enää sulje karttaa heti.
 
 ## Versio 3.15.1
 
