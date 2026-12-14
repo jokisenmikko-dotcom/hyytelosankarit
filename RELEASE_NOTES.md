@@ -2,6 +2,23 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.15.1
+
+### Lisäykset
+- Planeettojen ja Kuun kartalla on nyt oma paikkalista, kuten Maan kartalla. Lista näyttää kyseisen planeetan paikat: laskeutumispaikan (raketin), jokaisen luolan suun (esim. "Luola 200 m") ja jokaisen hauskan jutun. Paikan valinta siirtää pelaajan sen eteen. Lista toimii hiirellä, kosketuksella (isot napit, Kartta-nappi), näppäimistöllä ja ohjaimella (ristiohjain/tatti + A), ja 2 pelaajan ruudulla jokaisella on oma karttansa. Luolasta pääsee kartan kautta takaisin pinnalle. Kartta näyttää planeetan kiekon, ei Maan saarta.
+- PS5-ohjaimen kosketuslevy avaa kartan.
+- Planeetoilla lähellä olevan hauskan jutun nimi näkyy ohjeessa myös silloin, kun siitä ei voi tehdä mitään (esim. trampoliini).
+
+### Muutokset
+- Vasemmalla näkyvä toimintoohje näyttää nyt vain sen toiminnon, joka on juuri nyt mahdollinen: lapio, luolan suu, aarre, kaivuukohta, hauska juttu, raketti ja niin edelleen. Aiemmin planeetoilla näkyi useita ohjeita yhtä aikaa (esim. Kuutehtävä, Harava ja "palaa Maahan" samalla Käytä-napilla). Sama sääntö koskee nyt Maata ja lentokohteita: jos usea vihje on yhtä aikaa voimassa, näkyy vain viimeksi lähelle tullut. Toimintovihje voittaa pelkän tietotekstin. Ohje käyttää kosketusnappien nimiä tabletilla ([Käytä]), sekä näppäimistön ja ohjaimen nimiä, ja toimii pelaajakohtaisesti 2 pelaajalla.
+- Juokse-nappi tabletilla: napautus lukitsee juoksun päälle (nappi muuttuu oranssiksi), toinen napautus lopettaa sen, ja juoksu loppuu myös kun tatti on vapaana 2 sekuntia. Pitkä (yli sekunnin) painallus toimii kuten ennen pitona.
+- Välimuistin nimi on hyyte-v3.15.1, joten laitteet hakevat uuden version (myös oikean paikan Aarrekaapille).
+
+### Korjaukset
+- Planeetoilla ja Kuussa näkyi Maan ja Kuun ohjeita: "Kuutehtävä: mene lipulle", "Harava · E = ota" ja "E = palaa Maahan" jäivät päälle vaikka laskeutumispaikalta kävelisi pois. Ohjeet siivotaan nyt oikein.
+- Planeetan ohje (esim. hauskan jutun tietoteksti) jäi päälle Maahan palatessa. Nyt se poistuu.
+- Tabletin Juokse-nappi vaati koko ajan pitämistä toisella peukalolla, ja pelkkä napautus ei tehnyt mitään. Nyt napautus riittää. Tämä korjaa tilanteen, jossa juoksu "ei toiminut" (varmistettu testillä Maassa, Kuussa, kaikilla 10 planeetalla ja viidessä lentokohteessa).
+
 ## Versio 3.15
 
 ### Lisäykset
@@ -51,20 +68,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 - Korjattu monivalinta, jossa sama väärä vaihtoehto saattoi näkyä kahdesti (esim. "Yhdistä termit: 2x + 2x").
 - Nimien taivutus korjattu konsonanttiin päättyvillä nimillä (esim. Alvarilla, Eliasilla).
 - Ohjaimen A ja B toimivat nyt kartan paikkalistassa.
-
-## Versio 3.13
-
-### Lisäykset
-- Kodin TV:n uusi kanava 7 "Tiede-taiat": kahdeksan fysiikan ja kemian taikatemppua 8–10-vuotiaille. Kokeet ovat Sateenkaarilasi (nesteiden kerrokset), Kelluva muna, Taikapallo (staattinen sähkö ja vesisuihku), Pippuri ja saippua, Tulivuori, Kynttilä ja vesi, Kääntyvä nuoli ja Värinvaihtomehu.
-- Jokaisessa kokeessa pelaaja arvaa ensin ("Mitä luulet tapahtuvan?"), tekee kokeen itse ruudulla, lukee "Miksi näin käy?" -selityksen ja vastaa pieneen tietovisaan. Pisteet tulevat kokeesta, oikeasta arvauksesta ja oikeasta vastauksesta (kertaus antaa vähemmän).
-- Tulivuori, Kynttilä ja vesi sekä Värinvaihtomehu muistuttavat: "Kokeile oikeasti aikuisen kanssa!"
-- Tulostauluun tuli uusi Tiede-ryhmä (🔬 tiedepisteet, tehdyt kokeet, oikeat arvaukset ja vastaukset).
-- Kodin etuseinällä on kyltti "Tervetuloa kotiin <pelaajan nimi>". Kyltti käyttää aulan nimeä ja päivittyy, jos nimi vaihtuu. Myöhemmin liittyvä pelaaja saa myös oman nimensä kylttiin.
-
-### Muutokset
-- Peli alkaa ulkona: jokainen pelaaja seisoo muutaman metrin päässä oman kotinsa etuovesta, katse taloa kohti. Aiemmin pelaaja alkoi sohvalta TV:n ääressä. Myöhemmin liittyvä pelaaja ilmestyy samaan paikkaan. Sohvalle pääsee kuten ennenkin Käytä-napilla.
-- TV-kanavia on nyt seitsemän. Tiede-taiat toimii kosketuksella (kaikki napautetaan ruudulta, nauhassa vain ◀ Kanava, Kanava ▶ ja Nouse), näppäimistöllä (nuolet + Enter tai Välilyönti, E takaisin) ja ohjaimella (tatti + A). Se mahtuu jaetulla ruudulla jokaisen pelaajan omaan TV:hen.
-- Reinan ruokalista on Amerikano, Kokis, Vesi, Maito ja tikkari. Leipää tai muuta alkupalaa ei ole.
-
-### Korjaukset
-- Enter-näppäin ei enää poistu yksinpelistä aulaan. Enter hyväksyy valikossa vain, kun valikko on auki, ja se toimii TV-pelien OK-näppäimenä.
