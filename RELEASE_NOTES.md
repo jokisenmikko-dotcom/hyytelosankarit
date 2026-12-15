@@ -2,6 +2,23 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.17
+
+### Lisäykset
+- Aarteita voi nyt jättää kotiin ja ottaa takaisin. Kodin pihalla on Aarrekaappi, Aarrearkku ja Aarrehylly. Arkkuun mahtuu 60 aarretta, kaappiin 12 ja hyllylle 8. Kaapissa ja hyllyllä jätetyt aarteet näkyvät esineinä, ja arkun päällä näkyvät viisi ensimmäistä. Kun menet lähelle ja painat Käytä-nappia, valikosta voi jättää aarteen, ottaa aarteen takaisin reppuun tai katsoa repun sisällön. Valikko toimii nuolilla ja WASD:lla, Xbox- ja PS5-ohjaimen ristiohjaimella tai tatilla (A/✕ valitsee, B/○ sulkee) sekä kosketuksella. Jokaisella pelaajalla on oma reppu ja oma koti, ja aarteet tallentuvat. Kaverin kaappia ja hyllyä voi katsoa, mutta ei ottaa.
+- Aarrepussin saa auki missä vain: pidä Käytä-nappia pohjassa noin sekunnin (ohjaimessa □/X, näppäimistöllä E tai 2, kosketuksella Käytä-nappi). Lompakon valikossa on myös uusi 🎒 Aarrepussi -nappi.
+- Yllätyslahjat: aarteen voi antaa lahjaksi kaverille (toiselle pelaajalle samassa pelissä) aarrepussin valikosta: Anna aarre lahjaksi → valitse aarre → valitse kaveri. Kaverin ruudulle tulee pomppiva lahjapaketti, joka aukeaa, ja siinä on hauska viesti. Kun kaveri on lähellä, ruudulle tulee muistutus lahjan antamisesta. Yksinpelissä lahjavalinta on harmaana.
+- Aarteiden erikoisvoimat: kun aarre on repussa, siitä saa voiman. Hehkuva avaruusmuna: ei nälkää (nälkäpalkki ei laske). Kelluva kivi: painottomuus (korkeat, leijuvat hypyt ja hidas putoaminen). Myrskyn tuulikello: tuulenvauhti, 25 % nopeampi liike. Pikkuinen plasmapallo: tähtivalo, luolat valaistuvat kirkkaiksi ja ympärille tulee valoa. Kissan kulkunen: kissanystävä, planeettojen otukset tulevat luo eivätkä pakene. Rautameteoriitti: aarremagneetti, luolan aarteet liukuvat luoksesi ja hyppäävät reppuun. Kultainen minirengas: onnenrengas, maasta poimitut kolikot ovat tuplia. Voimat näkyvät pienenä kuvakkeena ja nimenä oman ruudun vasemmassa reunassa, ja niiden kuvaus näkyy repun valikossa. Kaappiin, hyllylle tai arkkuun jätetty aarre ei anna voimaa.
+
+### Muutokset
+- Vasemman yläkulman tekstit (pelaajan tiedot, oranssi ohjetekstit ja muut rivit) tulevat nyt yhteen pinoon, jossa rivit ovat aina allekkain eivätkä voi mennä päällekkäin. Se pätee kaikkialla: Maassa, planeetoilla, Kuussa, lentokohteissa, jaetulla ruudulla (2–4 pelaajaa), tabletilla ja puhelimella. Pitkä teksti rivittyy eikä peitä muita rivejä.
+- Ilmoitukset (esim. "Löysit aarteen") tulevat nyt pinoon ruudun keskelle eivätkä pääse päällekkäin. Kerralla näkyy enintään neljä.
+- Reppu- ja aarrevalikoissa lisätty kaikkien aarteiden voiman kuvaus.
+
+### Korjaukset
+- Saturnuksella (ja muissa kohteissa) oranssi ohjeteksti vasemmassa yläkulmassa meni päällekkäin muiden tekstien kanssa. Se on korjattu yleisesti kaikkiin kohteisiin.
+- Aarrekaapin vanha ohje avasi vain katselun. Nyt kaapista voi jättää ja ottaa aarteita ja siirtää niitä turvallisesti ilman, että aarre katoaa tai kopioituu.
+
 ## Versio 3.16
 
 ### Lisäykset
@@ -39,33 +56,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 - Planeetoilla ja Kuussa näkyi Maan ja Kuun ohjeita: "Kuutehtävä: mene lipulle", "Harava · E = ota" ja "E = palaa Maahan" jäivät päälle vaikka laskeutumispaikalta kävelisi pois. Ohjeet siivotaan nyt oikein.
 - Planeetan ohje (esim. hauskan jutun tietoteksti) jäi päälle Maahan palatessa. Nyt se poistuu.
 - Tabletin Juokse-nappi vaati koko ajan pitämistä toisella peukalolla, ja pelkkä napautus ei tehnyt mitään. Nyt napautus riittää. Tämä korjaa tilanteen, jossa juoksu "ei toiminut" (varmistettu testillä Maassa, Kuussa, kaikilla 10 planeetalla ja viidessä lentokohteessa).
-
-## Versio 3.15
-
-### Lisäykset
-- Lentomatkojen kohteissa näkyy nyt oikeita kansalliskukkia ja kansalliseläimiä. Kiina: luumunkukka, pioni ja jättiläispandat. Egypti: lootus (sininen lumme) ja taivaalla kiertävät arokotkat. Japani: kirsikankukka, krysanteemi ja vihreät fasaanit. USA: ruusu, biisonit ja valkopäämerikotkat. Ruotsi: kissankello, hirvet ja mustarastaat. Kukat pysyvät paikallaan. Eläimet vaeltelevat, väistävät pelaajia ja seiniä, eikä niiden läpi pääse. Lähellä ruutuun tulee eläimen nimi ja hauska fakta.
-- Planeetoilla ja kuilla vaeltelee 14 lajia mielikuvituseläimiä (esim. Kraatterikonna, Usvahiippari, Punapupu, Painopallero, Rengasrusakko, Jääkalaotus, Metaanimato, Liekkiliero). Kun menet lähelle, eläin sanoo puhekuplassa jotain paikkaan sopivaa, juoksee karkuun ja tulee myöhemmin takaisin.
-- Jokaisella planeetalla on 3 luolaa, joiden pituus on 50–500 m. Pitkissä luolissa (250 m tai enemmän) on isoja saleja. Luola vie planeetan sisälle, ja syvyys näkyy ruudulla. Joka käynnillä luolassa on uudet, satunnaiset aarteet (31 erilaista outoa artefaktia, joista kultaraketti ja kruunu ovat harvinaisia).
-- Jokaisen luolan suulla on lapio. Ota se mukaan, niin voit kaivaa luolan ✨-kohdista lisää aarteita.
-- Reppu: aarteet menevät reppuun ja kulkevat mukana Maahan. Reppu tallentuu laitteelle. Kodin pihalla on 🏆 Aarrekaappi, josta näet kaikki aarteesi.
-- Jokaiselle planeetalle tuli 3 teeman mukaista hauskaa juttua (yhteensä 30), ja jokaisessa on tietoisku:
-  - Merkurius: Kraatteritrampoliini, Jättilämpömittari, Aurinkokello-karuselli
-  - Venus: Tulivuoripomppu, Happosadevarjo-kioski, Kaasugeysir
-  - Mars: Pölypyörre, Olympus-minimäki, Mönkijän jäljet
-  - Jupiter: Suuren punaisen pilkun karuselli, Jättivaaka, Io-tulivuoren näköistaideteos
-  - Saturnus: Rengaskaruselli, Kelluva kumiankka, Kuu-opaste: Titan
-  - Uranus: Kyljellään pyörivä karuselli, Jääpomppulinna, Vino lipputanko
-  - Neptunus: Myrskytuulitunneli, Sininen pyörremyrsky, Timanttisadekyltti
-  - Europa: Vesigeysir, Jääkalastusreikä, Jäätrampoliini
-  - Titan: Metaanilampi, Siipiloikka-alusta, Huygens-luotaimen muistomerkki
-  - Aurinko: Plasmasuihkulähde, Auringonpilkkukaruselli, Aurinkoenergiapaneeli
-
-### Muutokset
-- Planeettojen kartat ovat noin 6 kertaa entistä suurempia (säde noin 2,5-kertainen). Maasto on jaettu lohkoihin, ja kaukaiset lohkot sekä eläimet piilotetaan, jotta peli pysyy sujuvana myös tableteilla.
-- Kaikki uudet asiat toimivat kosketuksella (napin nimi kehotteessa, esim. [Käytä]), näppäimistöllä, ohjaimilla ja kahden pelaajan jaetulla ruudulla.
-- Ohjaimella valikoissa ristiohjaimen tai tatin pitäminen pohjassa toistaa liikkeen, ja tatti reagoi kevyempään painallukseen.
-
-### Korjaukset
-- Xbox-ohjain työpöydän Chromessa: kääntyminen tuntui vuoroin viiveiseltä ja vuoroin nykivältä, koska tasoitus laskettiin jokaisella lukukerralla (yli 10 kertaa ruudussa). Nyt tasoitus lasketaan kerran ruudussa ajan mukaan, ja suunnanvaihto on nopea.
-- Oikea liipaisin ampui jo kevyestä kosketuksesta. Nyt liipaisimet (RT ja LT) ovat analogisia ja laukeavat noin kolmanneksen painalluksella.
-- Kun ohjaimen valikko oli auki, tatti ja A-nappi liikuttivat ja hypyttivät pelaajaa valikon takana. Nyt peli ei liiku valikon ollessa auki, eikä valikon sulkenut painallus jatku hyppynä.
