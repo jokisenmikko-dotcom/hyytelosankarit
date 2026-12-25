@@ -2,6 +2,24 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.18
+
+### Lisäykset
+- Pelihahmon siluettiviivat esteiden läpi: kun hahmo jää talon, tunnelin, kuntosalin seinän tai muun esteen sisään tai taakse, hahmon ääriviivat näkyvät oman pelaajan värisenä siluettina esteen läpi. Avoimella paikalla hahmo näkyy normaalisti ilman siluettia, ja ykköspersoonan kamerassa oma siluetti piiloutuu.
+- Palapelikoju kylään (Kikkailuradan vieressä ja karttalistassa nimellä 🧩 Palapelikoju):
+  - 10 kuvaa: pelin omat Kikkailuradan valokuvat (hyppypatjat ja verkko) sekä 8 uutta 8–12-vuotiaille sopivaa värikästä kuvaa (Avaruusmatka & Saturnus, Avaruuskissa Tähtipartio, Kilpa-auto & vauhtirata, Koralliriutta & aarre, Lohikäärmelinna, Metsän revontulet, Dinolaakso ja Hyytelösankarit kylässä).
+  - Kolme pelityyppiä: perinteinen 🧩 Palapeli (lukitusulokkeilla ja tarjottimella), 🔀 Liukupeli (aina ratkeavaksi sekoitettu lauta) ja 🔄 Kääntöpeli (käännä palat oikein päin).
+  - Palojen määrä säädettävissä vapaasti välillä 8–256 palaa (liukusäädin ja pikapainikkeet).
+  - Lapsille sopivat asetukset: vaikeustasopikavalinnat (Helppo / Normaali / Vaikea / Mestari), Haamukuva (Päällä / Himmeä / Pois), Palojen kierto, Reunapalat ensin, Magneettiapu (Pehmeä / Normaali / Tarkka), Ajastin (Rento / Ota aika), Äänet, Esikatselu ja Vihje.
+  - Vaikeustason mukainen pistesaalis ja kolikkopalkinto: isompi palamäärä ja vaikeammat asetukset antavat enemmän kolikoita lompakkoon ja pisteitä, ja omat ennätykset tallentuvat. Toimii hiirellä, kosketuksella, näppäimistöllä ja peliohjaimilla.
+
+### Muutokset
+- Karttalistaan lisätty 🧩 Palapelikoju nopeaa siirtymistä varten.
+- Kuntosalin karttasiirto listaa nyt kunkin kodin oman kuntosalin oikeassa maailmankoordinaatissa ja jättää sen pois Pistetaistosta, jossa kotisaleja ei ole.
+
+### Korjaukset
+- Korjattu Kuntosalin kameravika: kartasta 🏋️ Kuntosaliin siirryttäessä pelaaja päätyi aiemmin väärään paikkaan tunnelin harmaan seinän sisään. Nyt pelaaja laskeutuu selkeästi ulos kuntosalin oven eteen kasvot sisäänkäyntiin päin.
+
 ## Versio 3.17
 
 ### Lisäykset
@@ -40,19 +58,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 - Saturnuksen ja muiden planeettojen olentojen puhekuplissa pitkä teksti ei mahtunut kuplaan, eikä sitä voinut lukea.
 - Tabletin Kartta-napin napautus ei enää sulje karttaa heti.
 
-## Versio 3.15.1
-
-### Lisäykset
-- Planeettojen ja Kuun kartalla on nyt oma paikkalista, kuten Maan kartalla. Lista näyttää kyseisen planeetan paikat: laskeutumispaikan (raketin), jokaisen luolan suun (esim. "Luola 200 m") ja jokaisen hauskan jutun. Paikan valinta siirtää pelaajan sen eteen. Lista toimii hiirellä, kosketuksella (isot napit, Kartta-nappi), näppäimistöllä ja ohjaimella (ristiohjain/tatti + A), ja 2 pelaajan ruudulla jokaisella on oma karttansa. Luolasta pääsee kartan kautta takaisin pinnalle. Kartta näyttää planeetan kiekon, ei Maan saarta.
-- PS5-ohjaimen kosketuslevy avaa kartan.
-- Planeetoilla lähellä olevan hauskan jutun nimi näkyy ohjeessa myös silloin, kun siitä ei voi tehdä mitään (esim. trampoliini).
-
-### Muutokset
-- Vasemmalla näkyvä toimintoohje näyttää nyt vain sen toiminnon, joka on juuri nyt mahdollinen: lapio, luolan suu, aarre, kaivuukohta, hauska juttu, raketti ja niin edelleen. Aiemmin planeetoilla näkyi useita ohjeita yhtä aikaa (esim. Kuutehtävä, Harava ja "palaa Maahan" samalla Käytä-napilla). Sama sääntö koskee nyt Maata ja lentokohteita: jos usea vihje on yhtä aikaa voimassa, näkyy vain viimeksi lähelle tullut. Toimintovihje voittaa pelkän tietotekstin. Ohje käyttää kosketusnappien nimiä tabletilla ([Käytä]), sekä näppäimistön ja ohjaimen nimiä, ja toimii pelaajakohtaisesti 2 pelaajalla.
-- Juokse-nappi tabletilla: napautus lukitsee juoksun päälle (nappi muuttuu oranssiksi), toinen napautus lopettaa sen, ja juoksu loppuu myös kun tatti on vapaana 2 sekuntia. Pitkä (yli sekunnin) painallus toimii kuten ennen pitona.
-- Välimuistin nimi on hyyte-v3.15.1, joten laitteet hakevat uuden version (myös oikean paikan Aarrekaapille).
-
-### Korjaukset
-- Planeetoilla ja Kuussa näkyi Maan ja Kuun ohjeita: "Kuutehtävä: mene lipulle", "Harava · E = ota" ja "E = palaa Maahan" jäivät päälle vaikka laskeutumispaikalta kävelisi pois. Ohjeet siivotaan nyt oikein.
-- Planeetan ohje (esim. hauskan jutun tietoteksti) jäi päälle Maahan palatessa. Nyt se poistuu.
-- Tabletin Juokse-nappi vaati koko ajan pitämistä toisella peukalolla, ja pelkkä napautus ei tehnyt mitään. Nyt napautus riittää. Tämä korjaa tilanteen, jossa juoksu "ei toiminut" (varmistettu testillä Maassa, Kuussa, kaikilla 10 planeetalla ja viidessä lentokohteessa).
