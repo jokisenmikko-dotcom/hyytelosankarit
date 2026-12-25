@@ -2,6 +2,25 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.19
+
+### Lisäykset
+- Kuusipuureunukset (InstancedMesh) kaikille maakartoille: sekä Maan kylä- ja Pistetaisto-kartan kaikki neljä reunaa että kaikkien viiden lentomatkakohteen (Kiina, Egypti, Japani, Yhdysvallat, Ruotsi) reunat on nyt merkitty tiheällä kaksirivisellä kuusimetsällä. Planeetoilla on omat luonnolliset kallio- ja kraatterivallinsa.
+- Laajennetun Maan ulkokehälle lisätty luonnonmaisemaa: kuusimetsäsaarekkeita, kumpareita, kiviä ja niittykukkia.
+- Planeettojen 4-tasoinen Megaluola (kaikilla planeetoilla, näkyy planeetan Kartta-listassa nimellä 🕳️ Megaluola (4 tasoa) ja pinnalla loistavana kaksoiskristalliporttina):
+  - Neljä päällekkäistä, laajaa 96 × 96 m luolakerrosta alas päin: Taso 1 (Ylägalleria, −15 m), Taso 2 (Sinikristallihalli, −45 m), Taso 3 (Meripihka- & magmaholvit, −85 m) ja Taso 4 (Tähtiytimen syvin holvi, −130 m).
+  - Leveät 8 m rampit ylös ja alas, opastuslyhdyt ja -kyltit, reaaliaikainen syvyys-HUD, pomppukristallit, pikapaluukristalli syvimmästä holvista ylös, lapio- ja aarreyhteensopivuus sekä piilotettu 🐱 Kristallikissan alttari syvimmässä holvissa.
+
+### Muutokset
+- Kaikki kartat on laajennettu 4× suuremmiksi pinta-alaltaan (2× leveys × 2× syvyys):
+  - Maa (Kyläseikkailu & Pistetaisto): 800 × 800 m → 1600 × 1600 m (raja ±400 → ±800), maanpinta, sumu, piirtoetäisyys ja teleporttikartta päivitetty.
+  - Lentomatkakohteet (Kiina, Egypti, Japani, Yhdysvallat, Ruotsi): säde 70 m → 140 m (4× pinta-ala).
+  - Kuu (säde 120 m → 240 m) ja kaikki 10 aurinkokunnan planeettaa/kuuta (säde 2×, 4× pinta-ala) hajautetuilla keskipisteillä ja 12×4 LOD-maisemalohkoilla.
+- Teleporttikartta Maassa näyttää nyt kuusimetsän vihreän kehyksen ja sallii siirtymisen koko neliönmuotoiselle kartalle; planeettakartassa Megaluola erottuu violettina timanttimerkkinä.
+
+### Korjaukset
+- Sirkuksen sisätila ja autotallin salaluukku siirretty turvallisesti uuden ±800 m Maan kartan ulkopuolelle, ja Kuun alueraja päivitetty seuraamaan earthLimit()-rajaa.
+
 ## Versio 3.18
 
 ### Lisäykset
@@ -36,25 +55,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 ### Korjaukset
 - Saturnuksella (ja muissa kohteissa) oranssi ohjeteksti vasemmassa yläkulmassa meni päällekkäin muiden tekstien kanssa. Se on korjattu yleisesti kaikkiin kohteisiin.
 - Aarrekaapin vanha ohje avasi vain katselun. Nyt kaapista voi jättää ja ottaa aarteita ja siirtää niitä turvallisesti ilman, että aarre katoaa tai kopioituu.
-
-## Versio 3.16
-
-### Lisäykset
-- Kartta toimii nyt kaikilla ohjaimilla. Xbox-ohjaimella ja muilla ohjaimilla kartta aukeaa ja sulkeutuu, kun View-nappia (Back) pidetään pohjassa noin puoli sekuntia. PS5-ohjaimella sama tehdään pitämällä Create-nappia pohjassa, ja kosketuslevy toimii kuten ennen. Lyhyt View/Create-painallus avaa edelleen lompakon. Näppäimistöllä kartta aukeaa M-näppäimellä (P2: NumPad /) ja tabletilla Kartta-napilla. Ruudun alareunassa näkyy pieni ohje, jossa lukee oman laitteen karttanappi.
-- Kartta aukeaa ja sulkeutuu pehmeästi liukuen. Listaa selataan ristiohjaimella tai tatilla, ja pohjassa pitäminen toistaa liikkeen. Valittu paikka näkyy korostettuna, ja kartalla näkyy sen merkki. Siirron jälkeen näkyy lyhyt kimallus ja häivytys. Kartta toimii pelaajakohtaisesti kahden pelaajan pelissä.
-- Kartta toimii nyt myös lentomatkakohteissa. Lista näyttää lentokoneen ja kohteen nähtävyydet.
-- Kissabongaus: maailmaan on piilotettu kissoja. Kun silität kissaa, se lasketaan mukaan. Löydettyjen kissojen määrä näkyy repussa (🐱 Kissabongaus). Kun löydät kaikki, saat palkinnon reppuun. Kissat on piilotettu planeetoille, Kuuhun, luoliin ja lentokohteisiin, joten etsi tarkkaan!
-- Taivaalla näkyy planeetoilla ja Kuussa kissan tähtikuvio.
-- Reppuun voi löytyä uusia kissan tavaroita: kissan kulkunen, taikalankakerä ja kissankorvapanta.
-- Lentokohteisiin tuli uusia juttuja: Japanissa onnenkissa, Egyptissä kissapatsas, Kiinassa punaiset lyhdyt, USA:ssa puistonpenkki ja Ruotsissa juhannussalko.
-
-### Muutokset
-- Puhekuplat rivittävät tekstin ja sovittavat kokonsa tekstin mukaan, joten teksti mahtuu kuplaan aina. Kuplissa on hyvä kontrasti (tumma teksti valkoisella), ja kirjasin pysyy luettavana myös puhelimella, tabletilla ja jaetulla ruudulla.
-- Puhekupla näkyy pidempään, noin 6–9 sekuntia tekstin pituuden mukaan, jotta lapset ehtivät lukea sen. Kun olento juoksee karkuun, kupla jää paikalleen eikä lennä pois ruudulta. Sama koskee eläinten ja muiden hahmojen puhekuplia.
-- Alkuvalikon versionumero tulee nyt yhdestä paikasta (version.js), joten se päivittyy aina julkaisun mukana.
-
-### Korjaukset
-- Alkuvalikon otsikon alla luki yhä "versio 3.14" ja Uutta-teksti kertoi versiosta 3.14, ja Julkaisutiedot-kohdassa luki "versio 3.14", koska numerot oli kirjoitettu niihin kiinteästi eikä niitä päivitetty julkaisuissa. Nyt siinä näkyy oikea versio, ja alkuvalikon alareunassa näkyy myös versionumero.
-- Saturnuksen ja muiden planeettojen olentojen puhekuplissa pitkä teksti ei mahtunut kuplaan, eikä sitä voinut lukea.
-- Tabletin Kartta-napin napautus ei enää sulje karttaa heti.
-
