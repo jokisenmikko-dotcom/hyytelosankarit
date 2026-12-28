@@ -2,6 +2,21 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.20.1
+
+### Lisäykset
+- Automaattinen E2E-tarkistus varmistaa, että kaikkien 43 aseen jokainen muokattava parametri vaikuttaa oikeasti peliin tai tehosteisiin ja että oletusarvot vastaavat v3.19-tasapainoa.
+- Blaster-, Raidetykki- ja Teleportti-aseille lisätty värilliset säde- ja hehkutehosteet muokattavan värin ja paksuuden mukaan.
+
+### Muutokset
+- **Cheetah-vesipyssy** on nyt pelatessa selvästi isompi ja paremmin esillä sivukulmassa (CHEETAH-kylkiteksti ja avoin kahvarunko näkyvät selkeästi kamerassa), vesisuihku on paksumpi ja kirkkaampi, ja asevalintalistan valokuvakuvake on suurempi.
+- Kännykän kaksinpelin ylä-HUD ja kosketusnapit ovat entistä tiiviimpiä (nälkä, kolikot ja talkoot vierekkäin, kello ei enää peitä Pelaaja 2:n nimeä), ja alkuvalikon PS4-ohjainvinkki näkyy heti yläreunassa ilman vieritystä.
+
+### Korjaukset
+- Kytketty loput aseiden muokkausparametrit oikeaan pelikäyttäytymiseen kaikilla 43 aseella (lähitaisteluaseiden ulottuvuus/voima/nopeus, ansojen koko ja tulinopeus, laserin/raidetykin/blasterin paksuus, kantama ja väri, magneettien ja gravitaation kantama ja voima, peilin koko ja nopeus, teleportin latausnopeus ja hehku, kanisterin kesto ja lisävauhti, jakoavaimen korjausvoima ja erikoisaseiden kesto/kantama).
+- Palautettu kaikkien aseiden oletusarvot täsmälleen v3.19:n alkuperäisiin arvoihin (mm. lammasaseen nopeus 10, erikoisaseiden kantama 12 m ja oikeat oletuskestot).
+- Korjattu kännykän kaksinpelin vihjerivillä näkyneet raa'at `[Vaihda]`- ja `[Kamera]`-merkit luettavaan muotoon (`Vaihda = ase · Kamera = kuvakulma`).
+
 ## Versio 3.20
 
 ### Lisäykset
@@ -35,21 +50,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 
 ### Korjaukset
 - Sirkuksen sisätila ja autotallin salaluukku siirretty turvallisesti uuden ±800 m Maan kartan ulkopuolelle, ja Kuun alueraja päivitetty seuraamaan earthLimit()-rajaa.
-
-## Versio 3.18
-
-### Lisäykset
-- Pelihahmon siluettiviivat esteiden läpi: kun hahmo jää talon, tunnelin, kuntosalin seinän tai muun esteen sisään tai taakse, hahmon ääriviivat näkyvät oman pelaajan värisenä siluettina esteen läpi. Avoimella paikalla hahmo näkyy normaalisti ilman siluettia, ja ykköspersoonan kamerassa oma siluetti piiloutuu.
-- Palapelikoju kylään (Kikkailuradan vieressä ja karttalistassa nimellä 🧩 Palapelikoju):
-  - 10 kuvaa: pelin omat Kikkailuradan valokuvat (hyppypatjat ja verkko) sekä 8 uutta 8–12-vuotiaille sopivaa värikästä kuvaa (Avaruusmatka & Saturnus, Avaruuskissa Tähtipartio, Kilpa-auto & vauhtirata, Koralliriutta & aarre, Lohikäärmelinna, Metsän revontulet, Dinolaakso ja Hyytelösankarit kylässä).
-  - Kolme pelityyppiä: perinteinen 🧩 Palapeli (lukitusulokkeilla ja tarjottimella), 🔀 Liukupeli (aina ratkeavaksi sekoitettu lauta) ja 🔄 Kääntöpeli (käännä palat oikein päin).
-  - Palojen määrä säädettävissä vapaasti välillä 8–256 palaa (liukusäädin ja pikapainikkeet).
-  - Lapsille sopivat asetukset: vaikeustasopikavalinnat (Helppo / Normaali / Vaikea / Mestari), Haamukuva (Päällä / Himmeä / Pois), Palojen kierto, Reunapalat ensin, Magneettiapu (Pehmeä / Normaali / Tarkka), Ajastin (Rento / Ota aika), Äänet, Esikatselu ja Vihje.
-  - Vaikeustason mukainen pistesaalis ja kolikkopalkinto: isompi palamäärä ja vaikeammat asetukset antavat enemmän kolikoita lompakkoon ja pisteitä, ja omat ennätykset tallentuvat. Toimii hiirellä, kosketuksella, näppäimistöllä ja peliohjaimilla.
-
-### Muutokset
-- Karttalistaan lisätty 🧩 Palapelikoju nopeaa siirtymistä varten.
-- Kuntosalin karttasiirto listaa nyt kunkin kodin oman kuntosalin oikeassa maailmankoordinaatissa ja jättää sen pois Pistetaistosta, jossa kotisaleja ei ole.
-
-### Korjaukset
-- Korjattu Kuntosalin kameravika: kartasta 🏋️ Kuntosaliin siirryttäessä pelaaja päätyi aiemmin väärään paikkaan tunnelin harmaan seinän sisään. Nyt pelaaja laskeutuu selkeästi ulos kuntosalin oven eteen kasvot sisäänkäyntiin päin.
