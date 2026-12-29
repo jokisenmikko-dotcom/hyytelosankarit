@@ -2,6 +2,17 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.23.1
+
+### Lisäykset
+- Ei lisäyksiä tässä versiossa.
+
+### Muutokset
+- **Aarrepussin ja aarrepaikan valikossa voimien selitelista ei ole enää valittava rivi.** ✨ Voimat päällä -lista näkyy täysillä väreillä, mutta ohjaimen tai nuolten kohdistus ohittaa sen, koska siitä ei voi valita mitään.
+
+### Korjaukset
+- Ei korjauksia pelissä tässä versiossa. Painottomuus (Kelluva kivi) toimii samoin kuin versioissa 3.17–3.23: hyppy on noin 2,7 kertaa korkeampi ja leijuvampi. Vanha testi mittasi hypyn korkeuden kiinteän odotusajan jälkeen, ja hitaalla koneella mittaus ehti loppua ennen hypyn huippua. Testi odottaa nyt, että hahmo laskeutuu.
+
 ## Versio 3.23
 
 ### Lisäykset
@@ -26,14 +37,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 
 ### Korjaukset
 - **Hahmon pään yllä näkyi kaksi vihreää palkkia.** Nimikyltin (esim. Mikko) alla olevan 100/100-elämäpalkin lisäksi sen alapuolella näkyi vanha oranssireunainen vihreä elämäpalkki, joka näytti irralliselta läpikuultavalta laatikolta keskellä ruutua. Vanha palkki näytti saman elämäarvon kuin nimikyltin palkki, joten se on nyt piilotettu. Elämäpisteet näkyvät edelleen nimikyltin 100/100-palkissa ja ruudun kulman tiedoissa.
-
-## Versio 3.21.2
-
-### Lisäykset
-- Ei lisäyksiä tässä versiossa.
-
-### Muutokset
-- Palautelomakkeen otsikko on nyt **📮 Palaute Mikolle**, ja lähetetyn palautteen kuittaus on **Kiitos! Palaute lähti Mikolle 📮**.
-
-### Korjaukset
-- Ei korjauksia tässä versiossa.
