@@ -2,6 +2,23 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.21
+
+### Lisäykset
+- **📮 Palaute isälle**: lapset voivat lähettää pelistä bugiraportteja, parannusehdotuksia ja lisäysideoita isän Gmailiin. Lomakkeessa valitaan 🐞 Bugi, 💡 Parannusehdotus tai ✨ Lisäysidea, napautetaan valmiita vaihtoehtoja (esim. *jäin jumiin*, *kamera*, *ohjaimet*, *uusi ase*, *uusi eläin*), kirjoitetaan halutessa omin sanoin ja kerrotaan nimi (valmiiksi täytetty).
+- Palautelomake aukeaa kahdesta paikasta: alkuvalikon napista **📮 Palaute & ideat** (PS4-ohjainvinkin alla) ja pelin **Valikko**-ikkunan napista **📮 Lähetä palaute / bugi**. Pelin aikana napin painallus pysäyttää valikkoon paluun lähtölaskennan, joten peli ei poistu.
+- Viestiin liitetään automaattisesti pelin versio, aika, laite, näytön koko, ohjaimet, pelaajamäärä, pelimuoto, hahmon paikka ja sijainti sekä viimeisimmät virheet. Pelin aikana mukaan voi liittää kuvakaappauksen (oletuksena päällä, voi ottaa pois). Alkuvalikosta lähetettäessä mukaan tulee viimeisin pelipaikka.
+- Lomake toimii kosketuksella, hiirellä, näppäimistöllä ja peliohjaimella (ristiohjain/tatti siirtää, A/✕ valitsee, B/○ sulkee).
+- Jos lähetys ei onnistu tai lähetysosoitetta ei ole vielä otettu käyttöön, palaute tallentuu peliin ja lähtee itsestään myöhemmin. Peräkkäisten lähetysten välissä on 20 sekunnin tauko.
+- Lähetystä varten on Google Apps Script -ohjelma (`docs/apps_script/Code.gs`) ja suomenkielinen asennusohje (`docs/apps_script/ASENNUS.md`). Viestit kulkevat vain oman Google-tilin kautta, eikä sähköpostiosoitetta ole kirjoitettu koodiin.
+
+### Muutokset
+- Pelin Valikko-ikkunassa voi nyt siirtää kohdistusta ohjaimen ristiohjaimella tai näppäimistön nuolilla ja valita kohdalla olevan napin A/✕- tai Enter-näppäimellä.
+- Alkuvalikon PS4-ohjainvinkki ja uusi palautepainike ovat nyt Pelaaja 1:n ohjaimella valittavissa.
+
+### Korjaukset
+- Ei korjauksia tässä versiossa.
+
 ## Versio 3.20.1
 
 ### Lisäykset
@@ -32,21 +49,3 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 ### Korjaukset
 - Korjattu vika, jossa toisen pelaajan kosketusliikeohjain (tatti) ei näkynyt ollenkaan kännykän näytöllä kaksinpelissä.
 
-## Versio 3.19
-
-### Lisäykset
-- Kuusipuureunukset (InstancedMesh) kaikille maakartoille: sekä Maan kylä- ja Pistetaisto-kartan kaikki neljä reunaa että kaikkien viiden lentomatkakohteen (Kiina, Egypti, Japani, Yhdysvallat, Ruotsi) reunat on nyt merkitty tiheällä kaksirivisellä kuusimetsällä. Planeetoilla on omat luonnolliset kallio- ja kraatterivallinsa.
-- Laajennetun Maan ulkokehälle lisätty luonnonmaisemaa: kuusimetsäsaarekkeita, kumpareita, kiviä ja niittykukkia.
-- Planeettojen 4-tasoinen Megaluola (kaikilla planeetoilla, näkyy planeetan Kartta-listassa nimellä 🕳️ Megaluola (4 tasoa) ja pinnalla loistavana kaksoiskristalliporttina):
-  - Neljä päällekkäistä, laajaa 96 × 96 m luolakerrosta alas päin: Taso 1 (Ylägalleria, −15 m), Taso 2 (Sinikristallihalli, −45 m), Taso 3 (Meripihka- & magmaholvit, −85 m) ja Taso 4 (Tähtiytimen syvin holvi, −130 m).
-  - Leveät 8 m rampit ylös ja alas, opastuslyhdyt ja -kyltit, reaaliaikainen syvyys-HUD, pomppukristallit, pikapaluukristalli syvimmästä holvista ylös, lapio- ja aarreyhteensopivuus sekä piilotettu 🐱 Kristallikissan alttari syvimmässä holvissa.
-
-### Muutokset
-- Kaikki kartat on laajennettu 4× suuremmiksi pinta-alaltaan (2× leveys × 2× syvyys):
-  - Maa (Kyläseikkailu & Pistetaisto): 800 × 800 m → 1600 × 1600 m (raja ±400 → ±800), maanpinta, sumu, piirtoetäisyys ja teleporttikartta päivitetty.
-  - Lentomatkakohteet (Kiina, Egypti, Japani, Yhdysvallat, Ruotsi): säde 70 m → 140 m (4× pinta-ala).
-  - Kuu (säde 120 m → 240 m) ja kaikki 10 aurinkokunnan planeettaa/kuuta (säde 2×, 4× pinta-ala) hajautetuilla keskipisteillä ja 12×4 LOD-maisemalohkoilla.
-- Teleporttikartta Maassa näyttää nyt kuusimetsän vihreän kehyksen ja sallii siirtymisen koko neliönmuotoiselle kartalle; planeettakartassa Megaluola erottuu violettina timanttimerkkinä.
-
-### Korjaukset
-- Sirkuksen sisätila ja autotallin salaluukku siirretty turvallisesti uuden ±800 m Maan kartan ulkopuolelle, ja Kuun alueraja päivitetty seuraamaan earthLimit()-rajaa.
