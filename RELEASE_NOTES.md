@@ -2,6 +2,17 @@
 
 Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa versiossa järjestys on: Lisäykset, Muutokset, Korjaukset.
 
+## Versio 3.21.1
+
+### Lisäykset
+- Ei lisäyksiä tässä versiossa.
+
+### Muutokset
+- **📮 Palaute toimitetaan nyt isän Gmailiin.** Lasten bugiraportit, parannusehdotukset ja lisäysideat lähtevät suoraan isälle. Laitteelle aiemmin tallentuneet palautteet lähetetään automaattisesti, kun peli avataan nettiyhteyden kanssa.
+
+### Korjaukset
+- Palautteet, jotka tallentuivat laitteelle ennen pelin sulkemista tai päivittämistä, lähtevät nyt automaattisesti isälle. Aiemmin jonoon jäänyt palaute ei lähtenyt pelin uudelleenavauksen jälkeen.
+
 ## Versio 3.21
 
 ### Lisäykset
@@ -33,19 +44,4 @@ Tässä tiedostossa näkyvät nykyinen versio ja kaksi edellistä. Jokaisessa ve
 - Kytketty loput aseiden muokkausparametrit oikeaan pelikäyttäytymiseen kaikilla 43 aseella (lähitaisteluaseiden ulottuvuus/voima/nopeus, ansojen koko ja tulinopeus, laserin/raidetykin/blasterin paksuus, kantama ja väri, magneettien ja gravitaation kantama ja voima, peilin koko ja nopeus, teleportin latausnopeus ja hehku, kanisterin kesto ja lisävauhti, jakoavaimen korjausvoima ja erikoisaseiden kesto/kantama).
 - Palautettu kaikkien aseiden oletusarvot täsmälleen v3.19:n alkuperäisiin arvoihin (mm. lammasaseen nopeus 10, erikoisaseiden kantama 12 m ja oikeat oletuskestot).
 - Korjattu kännykän kaksinpelin vihjerivillä näkyneet raa'at `[Vaihda]`- ja `[Kamera]`-merkit luettavaan muotoon (`Vaihda = ase · Kamera = kuvakulma`).
-
-## Versio 3.20
-
-### Lisäykset
-- Uusi valittava ase: **Vesipyssy** (Cheetah-vesipyssy) omalla yksityiskohtaisella 3D-mallilla (harmaa kulmikas runko, turkoosi suutin ja korkki, hopeinen yläkisko, valkoinen avoin kahvarunko, turkoosi liipaisin & kahvapinta sekä oranssi logo ja CHEETAH-teksti) ja aidolla kuvakkeella valintalistassa. Ampuu jatkuvaa kastelevaa vesisuihkua ja vesiroiskeita.
-- Aseiden ominaisuuksien ja värin muokkaus: jokaisen aseen kohdalla valintataulukossa on nyt ⚙-muokkausnappi. Voit vaihtaa aseen päävärin sekä säätää 2–4 asekohtaista ominaisuutta järkevissä rajoissa (esim. Limapyssyssä liman sitkoisuus 1–10 s, lentonopeus, möhkäleen paksuus ja väri; Vesipyssyssä suihkun nopeus, paksuus, pisaramäärä ja veden väri). Asetukset tallentuvat pelaajakohtaisesti ja palautuvat oletuksiin yhdellä napilla. Toimii hiirellä, kosketuksella, näppäimistöllä ja peliohjaimella.
-- **🐱 Kissatrampoliini & Ilmapallopop** jokaisen pelaajan kotitalon etupihalla heti näkyvissä peliä aloittaessa: pompi korkealle komboja keräten ja poksauta leijuvat ilmapallot (myös kultainen kissapallo +5 kolikkoa!) joko hyppäämällä tai ampumalla Vesipyssyllä.
-- Alkuvalikkoon lisätty klikattava vinkki (**"Pojat, pleikan ohjaimet voi liittää kännykkään peliohjaimiksi kaksinpeleihin :)"**), josta aukeavat selkeät suomenkieliset Bluetooth-paritusohjeet kahdelle PS4-ohjaimelle Android-puhelimessa.
-
-### Muutokset
-- Kännykän kaksinpelin jaettu ruutu on nyt paljon tiiviimpi: pienempi HUD ja kompakti kosketusasettelu vaaka-asennossa, jotta pelimaailma näkyy selkeästi.
-- Kahden PS4/PS5/Xbox-ohjaimen tuki puhelimessa: kumpikin ohjain ohjaa omaa pelaajaansa, kosketusohjaimet piiloutuvat kokonaan peliohjaimia käytettäessä ja PS4-ohjaimet tunnistetaan omalla nimellään.
-
-### Korjaukset
-- Korjattu vika, jossa toisen pelaajan kosketusliikeohjain (tatti) ei näkynyt ollenkaan kännykän näytöllä kaksinpelissä.
 
